@@ -1,18 +1,30 @@
 # Windows Media Setup (New v0.8.1 or higher)
 -  Using the new windows media setup is as easy as flipping a switch. Simply **Enable Windows Media Mode**.
 -  If you have another media source such as a browser, simply copy the name from the log and add it to the **Approved Media Source List** separated by commas.
-![image](https://user-images.githubusercontent.com/101527472/196054796-f43bfe04-bcfe-4845-98bf-0f8b383ef4fd.png)
-- Variables you can add or remove from "Customize Media Output Text" (include them in {})
-   - spotifySymbol
-   - title
-   - artist
-   - source
-   - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/OSC%20Listener%20Setup.md)
-       - bpm
-       - averageTrackerBattery
-       - leftControllerBattery
-       - rightControllerBattery
-       - averageControllerBattery    
+- Turn on **Update on Output Interval** to have the output refresh on the interval that you determine
+- You can even Customize the text that appears as you wish 
+-  Variables you can add or remove from "Customize Media Output Text" (include them in {})
+```
+{spotifySymbol}
+{title}
+{artist}
+{source}
+```
+- Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
+```
+{bpm}
+{averageTrackerBattery}
+{leftControllerBattery}
+{rightControllerBattery}
+{averageControllerBattery}
+```
+Example Customized Media Output Text
+```
+Vibing to {title} by {artist} on Spotify | Controllers: {averageControllerBattery}% | Trackers: {averageTrackerBattery}%
+```
+
+![image](https://user-images.githubusercontent.com/101527472/197611148-df6fb81a-3c07-48e3-a009-e6a159846faa.png)
+
 
 -  Make sure you turned on OSC from the VRChat radial menu!!!!!!!!!!!!!!!!!!! <br />
 ![EnableOSC (1)](https://user-images.githubusercontent.com/101527472/189431342-18dfecda-df3b-40c0-be66-6ecb56107543.gif) <br />
