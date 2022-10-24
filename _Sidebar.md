@@ -1,5 +1,5 @@
 # Need Help / Have Questions / Wanna make suggestions?
--  [Join the Discord server](https://discord.gg/YjgR9SWPnW) <br />
+-  Join the [Discord Server](https://discord.gg/YjgR9SWPnW) <br />
 
 # Donate
 - Leave me a Github Star ⭐ (it's free) or <br />
