@@ -1,7 +1,7 @@
 # Installation
 
 
-- Download the latest version from [releases](https://github.com/VRCWizard/TTS-Voice-Wizard/releases) (it will be named something like TTSVoiceWizard-vx.x.x.zip, not the source code), unzip the folder and run the .exe file (recommended to use **"latest"** release, not pre-release) <br />
+- Download the latest version from [releases](https://github.com/VRCWizard/TTS-Voice-Wizard/releases) (it will be named something like TTSVoiceWizard-vx.x.x.zip, not the source code), unzip/extract the folder and run the .exe file (recommended to use **"latest"** release, not pre-release) <br />
 
 
 - It may ask you to install missing framework for .Net upon running the .exe file.<br />
