@@ -39,13 +39,15 @@ Vibing to {title} by {artist} on Spotify | Controllers: {averageControllerBatter
 -  Create a new app
 ![image](https://user-images.githubusercontent.com/101527472/189543060-73dce2e7-0539-46d9-8d29-8d95fc582b09.png)
 
--  add the correct redirect URI http://localhost:5000/callback
+-  Add the correct redirect URI http://localhost:5000/callback
 ![image](https://user-images.githubusercontent.com/101527472/184249336-b0c075c3-6a71-4b6f-b60b-0bd6ce012af7.png)
 ![image](https://user-images.githubusercontent.com/101527472/184249358-79ef66c1-890a-46ab-84ea-db3ec70d872f.png)
-- save the change
-- you can now copy your Client ID into TTS Voice Wizard and click the Connect Spotify Button (The Client ID in this picture will not work, unless I were to add your email to the "users and access" tab)
+- Save the changes
+- In TTS Voice Wizard **Enable Spotify API Mode**
+- You can now copy your **Client ID** into TTS Voice Wizard and click the **Connect Spotify** Button 
+    -  The Client ID in this picture will not work unless I were to add your email to the "users and access" tab
 ![image](https://user-images.githubusercontent.com/101527472/184249500-e217f021-1473-4056-8476-d19cb2e16af8.png)
-![image](https://user-images.githubusercontent.com/101527472/184249619-0c284fc5-b8cd-41cd-9c15-b5d3889eb442.png)
+![image](https://user-images.githubusercontent.com/101527472/197616561-71417189-be96-400e-8fd1-3e444e3ef99a.png)
 -  You can then use KAT https://github.com/VRCWizard/TTS-Voice-Wizard#killfrenzy-avatar-text to display the text (shown in the section below) or the new VRChat Chatbox
 ![image](https://user-images.githubusercontent.com/101527472/184250055-0ce6dbf1-b474-440e-bff6-91c0805059b8.png)
 ![image](https://user-images.githubusercontent.com/101527472/184250129-65706fdc-ae58-4f32-a4ef-84308c9f4b87.png)
