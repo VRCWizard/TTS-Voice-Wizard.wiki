@@ -1,4 +1,4 @@
-#### Web Captioner Speech to Text Instructions:
+#### How to use Web Captioner for speech to text
 - Connect Web Captioner Webhook in TTS Voice Wizard
 -  Go to https://webcaptioner.com/captioner 
 -  Settings (bottom right) > Channels > Webhook
