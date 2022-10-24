@@ -24,7 +24,8 @@ Vibing to {title} by {artist} on Spotify | Controllers: {averageControllerBatter
 ```
 
 ![image](https://user-images.githubusercontent.com/101527472/197611148-df6fb81a-3c07-48e3-a009-e6a159846faa.png)
-
+## Displaying Text in VRChat
+Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup) for text output options and troubleshooting suggestions.
 
 # Spotify API Mode Setup
 -  Go to the Spotify developer dashboard https://developer.spotify.com/dashboard/
@@ -70,5 +71,5 @@ Listening to {title} - {artist} {progressMinutes)/{durationMinutes) on Spotify
    
 ![image](https://user-images.githubusercontent.com/101527472/189544304-8ed4c7c9-ff54-4db3-a8fc-a1be0e465247.png)
 
-# Displaying Text in VRChat
+## Displaying Text in VRChat
 Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup) for text output options and troubleshooting suggestions.
