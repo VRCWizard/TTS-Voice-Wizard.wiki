@@ -1,4 +1,4 @@
-# TTS-Voice-Wizard
+# Features
 
 Use TTS Voice Wizard's accessibility features to improve your VRChat experience (**it works outside of VRChat too!**)<br />
 * You can convert your Speech to Text and back to Speech through Microsoft Azure Voice Recognition and TTS.<br />
