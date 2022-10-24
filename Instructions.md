@@ -23,7 +23,7 @@ Use TTS Voice Wizard's accessibility features to improve your VRChat experience 
 - It may ask you to install missing framework for .Net upon running the .exe file.<br />
 <img src="https://user-images.githubusercontent.com/101527472/161798516-682fba28-e549-40fe-83c3-2f1e0c18fd2f.png" width="500" height="200" /> <br />
 
-- Download the and run both the x64 and x86 version for windows desktop apps.<br />
+- Download and run both the x64 and x86 version for windows desktop apps.<br />
     - Versions 0.8.0.1 and up require x86 framework for .NET
 
 <img src="https://user-images.githubusercontent.com/101527472/197399995-b96f4605-09c2-4ed4-b94f-8d395f0b0aff.png" width="800" height="400" /> <br />
