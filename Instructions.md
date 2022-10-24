@@ -32,14 +32,14 @@ This video just runs through the instructions on this page.
 - If popup does not appear and application does not start use this [.Net Runtime Referal Link](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral)
 - Microsoft Edge must be installed for this program to function properly
 
-# How to setup Speech to Text and TTS
+# Speech to Text and TTS
 
-## Azure (Recommended)
+### Azure (Recommended)
 -  [Setup Speech to Text and TTS with Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Azure%20Setup.md) <br />
     - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
 
 
-## System Speech
+### System Speech
 - If you don't want to setup / use the Azure Conginitive Speech Services you can use your windows build in speech to text and text to speech engine. <br />
 - Whats the difference you may ask?
     -  Azure can cost money if used too often but is just fine and can be used completely free for most moderate users (information about avoding azure charges can be found in the Azure guide above aswell as pinned in the announcements section of the discord server)
@@ -47,8 +47,11 @@ This video just runs through the instructions on this page.
 
 -  [Setup Speech to Text and TTS using Windows built in System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/System%20Speech%20Setup.md) <br />
 
+### Web Captioner
+-  [Setup Speech to Text with Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Web%20Captioner%20Setup.md) <br />
+-  Note that you will have to use a separate option for TTS such as Azure, System Speech or FonixTalk
 
-# How to enable Spotify integration
+# Spotify / Windows Media Integration
 -  [Spotify integration setup guide](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Spotify%20Setup.md)
     - Used to display the details of the song you are listening to in text
 
