@@ -1,19 +1,3 @@
-# Features
-
-Use TTS Voice Wizard's accessibility features to improve your VRChat experience (**it works outside of VRChat too!**)<br />
-* You can convert your Speech to Text and back to Speech through Microsoft Azure Voice Recognition and TTS.<br />
-* You can send what you say as OSC messages to VRChat to be displayed on your avatar using KillFrenzyAvatarText or VRChats Chatbox!<br />
-* You can translate what you say in one language to one of **20+ other support languages!** (Have a language you want added? Join the discord linked below and let me know!) <br />
-* There are **100+ different** voices with various customization options so you can pick a voice that best suits you! <br />
-* You can even let others know what you are listening to on Spotify by having a songs title, artist and progress appear above you! <br />
-### Demonstration Video
-
-
-[![TTSVoiceWizard an OSC Speech to TTS App for VRChat](https://user-images.githubusercontent.com/101527472/181857099-15efc1ec-863d-4e1c-90aa-a5d8c432ca0b.png))](https://youtu.be/wBRUcx9EWes "TTSVoiceWizard an OSC Speech to TTS App for VRChat")
-
-
-
-
 # Installation
 
 
