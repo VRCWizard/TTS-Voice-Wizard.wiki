@@ -1,4 +1,4 @@
-# Windows Media Setup (New v0.8.1 or higher)
+# Windows Media Mode Setup
 -  Using the new windows media setup is as easy as flipping a switch. Simply **Enable Windows Media Mode**.
 -  If you have another media source such as a browser, simply copy the name from the log and add it to the **Approved Media Source List** separated by commas.
 - Turn on **Update on Output Interval** to have the output refresh on the interval that you determine
@@ -26,7 +26,7 @@ Vibing to {title} by {artist} on Spotify | Controllers: {averageControllerBatter
 ![image](https://user-images.githubusercontent.com/101527472/197611148-df6fb81a-3c07-48e3-a009-e6a159846faa.png)
 
 
-# How to setup Spotify Feature (v0.7.9.5 or lower, still applies to newer versions but pictures need to be updated)
+# Spotify API Mode Setup
 -  Go to the Spotify developer dashboard https://developer.spotify.com/dashboard/
 -  Create a new app
 ![image](https://user-images.githubusercontent.com/101527472/189543060-73dce2e7-0539-46d9-8d29-8d95fc582b09.png)
