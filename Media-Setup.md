@@ -66,7 +66,7 @@ Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/T
 ```
 Example Customized Media Output Text
 ```
-Listening to {title} - {artist} {progressMinutes)/{durationMinutes) on Spotify
+Listening to {title} - {artist} {progressMinutes}/{durationMinutes} on Spotify
 ```
    
 ![image](https://user-images.githubusercontent.com/101527472/189544304-8ed4c7c9-ff54-4db3-a8fc-a1be0e465247.png)
