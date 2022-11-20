@@ -1,5 +1,8 @@
 #### How to use Web Captioner for speech to text
 - Connect Web Captioner Webhook in TTS Voice Wizard
+![image](https://user-images.githubusercontent.com/101527472/202877718-6a376815-f0ca-42f3-ad90-722e01d61735.png)
+
+
 -  Go to https://webcaptioner.com/captioner 
 -  Settings (bottom right) > Channels > Webhook
 -  Set 'http://localhost:8080/' as the Webhook URL and experiment with different chunking values (I recommend a large value so it only sends when you finish talking). 
