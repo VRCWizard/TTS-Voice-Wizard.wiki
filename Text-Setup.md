@@ -1,12 +1,12 @@
 # How to get Text in VRChat
+-  Make sure to turn on OSC from the VRChat radial menu <br />
+![EnableOSC (1)](https://user-images.githubusercontent.com/101527472/189733533-957f6e92-ebba-4c67-b857-f1abac9d0eb3.gif)
 - Both text output options are on by default in TTS Voice Wizard > Settings > Text Ouput 
     - So you don't have to mess with this
 ![image](https://user-images.githubusercontent.com/101527472/198512265-3c8c51a6-2715-4abd-893b-4cdd6152e844.png)
 
 ## Option 1: VRChat Chatbox
 - You can now use the new VRChat Chatboxes by default <br />
-    -  Make sure to turn on OSC from the VRChat radial menu <br />
-![EnableOSC (1)](https://user-images.githubusercontent.com/101527472/189733533-957f6e92-ebba-4c67-b857-f1abac9d0eb3.gif)
 - Example image of the VRChat Chatbox
 ![image](https://user-images.githubusercontent.com/101527472/198512098-ea1b84a5-4ca9-4aac-84cb-46f86d1683e2.png)
 
