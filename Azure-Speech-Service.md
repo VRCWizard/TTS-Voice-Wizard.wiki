@@ -13,7 +13,10 @@ or <br />
 - **Follow this video to get your key and region information:**<br />
 [![How to get your Key and Region](https://user-images.githubusercontent.com/101527472/181855148-a90bdabb-f997-4e5e-b574-d32b6bbe3035.png)](https://youtube.com/clip/Ugkxe7HlljnV9iwlI7AnAOx6YJSDus7K1GZF "How to get your Key and Region")
 
-- **I am not responsible for any charges you recieve if you upgrade from a Free Azure Account! It is up to you to monitor your own usage if you are using a pay-as-you-go azure account** <br />
+- The pricing tier for your speech service in azure should be set to **F0 Free** if you wish to take advantage of azures free monthly limits and not be charged
+![image](https://user-images.githubusercontent.com/101527472/207149853-6b4a3492-01d3-44c5-94b7-ddddab7bb43c.png)
+
+- **I am not responsible for any charges you receive if you upgrade from a Free Azure Account and use S0 Standard pricing! It is up to you to monitor your own usage if you are using a pay-as-you-go azure account** <br />
     - [Spending Limits](https://docs.microsoft.com/en-us/azure/cost-management-billing/manage/spending-limit)  <br />
     - [Avoid Charges](https://docs.microsoft.com/en-us/azure/cost-management-billing/manage/avoid-charges-free-account) <br />
     - [Azure Speech Service Pricing and Free Monthly Limits](https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/) <br />
@@ -35,7 +38,28 @@ or <br />
 
 - You will then need change the Apps **Output Device**  to the **Virtual Cable** which will allow you to play the TTS though your microphone.<br/>
 **---SETTINGS HAVE BEEN MOVED TO THE NEW AUDIO SETTINGS TAB---**
-![image](https://user-images.githubusercontent.com/101527472/188167891-e19cbb7f-fa17-4bc9-8934-f23f9f91ca5e.png)
+![image](https://user-images.githubusercontent.com/101527472/207146096-ab971f43-c3b1-41e3-b9d0-8141c450edcb.png)
+
+# Features 
+
+### Text to Speech Tab
+- Many azure voices have options for selecting **Speaking Styles**
+    - These can drastically change the sounds of voices (try them out)
+- **Spoken Language** is the language that you speak natively 
+- **Translation Language** is the language that you wish to translate to.
+    - It should be set to **No Translation (Default)** when not in use
+    - Speak to text hours and translation hours are separate you get 5 hours each
+        - Pro Tip: You can technically use all your 5 for your free monthly speak to text hours and then use **Translation Language** set to your Spoken Language for an extra 5 extra hours
+### Azure Settings
+- **Dictionary** takes advantage of Azure's Phrase List feature to allow users to add new words to be recognized.
+    - For instance, it can be used for words like "Pogchamp" or user names that Azure wouldn't know otherwise
+    - Separate different words or phrases with commas.
+    - Phrase List Example:
+```
+VRChat, Sippbox, Poiyomi, Pogchamp, Suss E Baka
+```
+- Continuous Recognition (Azure) allows a user to continuously speak and have their words transcribed without constantly pressing the speech to text button
+    - WARNING: You will quickly use up your free azure limit with this feature enabled.
 
 
 
