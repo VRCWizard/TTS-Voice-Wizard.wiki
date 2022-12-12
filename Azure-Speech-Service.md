@@ -33,7 +33,8 @@ or <br />
 
 - Follow this small [guide on downloading your virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Virtual%20Cable%20Setup.md)
 
-- You will then need change the Apps **Output Device**  to the **Virtual Cable** which will allow you to play the TTS though your microphone. 
+- You will then need change the Apps **Output Device**  to the **Virtual Cable** which will allow you to play the TTS though your microphone.<br/>
+**---SETTINGS HAVE BEEN MOVED TO THE NEW AUDIO SETTINGS TAB---**
 ![image](https://user-images.githubusercontent.com/101527472/188167891-e19cbb7f-fa17-4bc9-8934-f23f9f91ca5e.png)
 
 
