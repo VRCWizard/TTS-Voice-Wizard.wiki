@@ -10,6 +10,7 @@
         - WINDOWS 10- Settings > Sound > App volume and device preferences<br />
         - WINDOWS 11- Settings > Sound > Volume Mixer<br />
         (find TTS voice wizard and change the input device to your microphone)<br />
+**---SETTINGS HAVE BEEN MOVED TO THE NEW AUDIO SETTINGS TAB---**
    ![image](https://user-images.githubusercontent.com/101527472/188168225-c10efdbe-a163-4957-a485-8e7bf25de4dd.png)
    
 # How to get Text in VRChat
