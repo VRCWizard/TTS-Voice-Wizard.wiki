@@ -36,7 +36,7 @@ Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/T
 ![image](https://user-images.githubusercontent.com/101527472/184249336-b0c075c3-6a71-4b6f-b60b-0bd6ce012af7.png)
 ![image](https://user-images.githubusercontent.com/101527472/184249358-79ef66c1-890a-46ab-84ea-db3ec70d872f.png)
 - Save the changes
-- In TTS Voice Wizard **Enable Spotify API Mode**
+- In TTS Voice Wizard Navigate to **Addons > Media Integration** and **Enable Spotify API Mode**
 - You can now copy your **Client ID** into TTS Voice Wizard and click the **Connect Spotify** Button 
     -  The Client ID in this picture will not work unless I were to add your email to the "users and access" tab
 ![image](https://user-images.githubusercontent.com/101527472/184249500-e217f021-1473-4056-8476-d19cb2e16af8.png)
