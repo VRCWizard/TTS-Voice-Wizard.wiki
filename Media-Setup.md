@@ -1,5 +1,5 @@
 # Windows Media Mode Setup
--  Using the new windows media setup is as easy as flipping a switch. Simply **Enable Windows Media Mode**.
+-  Using the new windows media setup is as easy as flipping a switch. Navigate to **Addons > Media Integration** and simply **Enable Windows Media Mode**.
 -  If you have another media source such as a browser, simply copy the name from the log and add it to the **Approved Media Source List** separated by commas.
 - Turn on **Update on Output Interval** to have the output refresh on the interval that you determine
 - You can even Customize the text that appears as you wish 
