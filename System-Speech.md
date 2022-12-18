@@ -13,7 +13,7 @@
 **---SETTINGS HAVE BEEN MOVED TO THE NEW AUDIO SETTINGS TAB---**
    ![image](https://user-images.githubusercontent.com/101527472/188168225-c10efdbe-a163-4957-a485-8e7bf25de4dd.png)
 
-#How to Make System Speech Understand Me Better?
+# How to Make System Speech Understand Me Better?
 - [Training Speech Recognition](https://www.thewindowsclub.com/windows-speech-recognition-voice-training)
 - [Add, Delete, Prevent, and Edit Speech Dictionary](https://www.tenforums.com/tutorials/120879-add-delete-prevent-edit-speech-dictionary-words-windows-10-a.html)
 
