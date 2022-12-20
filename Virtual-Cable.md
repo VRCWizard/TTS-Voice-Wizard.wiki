@@ -12,4 +12,4 @@ Control Panel > Sound > Recording > Select the Virtual Cable Output > Properties
 
 
 - Your microphone/input device for TTSVoiceWizard should be whatever microphone you normally use!
-- In the application you want the audio to play in like VRChat or Discord you will set your microphone to the vitrual cable!
+- In the application you want the audio to play in, like VRChat or Discord you will set your microphone to the virtual cable!
