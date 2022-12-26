@@ -24,6 +24,7 @@
 ## Troubleshooting
 
 - If Chatbox is not working try resetting the OSC folder by clicking the **Reset Config** button from the VRChat radial menu next to **Enable OSC** 
+    - After turning on OSC for the first time you may need to restart VRChat for it to work properly.
 - If you did this and the text still does not appear then you must go to %appdata%..\LocalLow\VRChat and delete the OSC folder <br />
     -  Closing VRChat, deleting the OSC folder, then restarting VRChat is the proper order of operations
 - If you did all this and you still see no text in VRChat from the chatbox you may need to restart your computer
