@@ -38,6 +38,19 @@ This video just runs through most of the instructions for basic setup and speech
 -  [Setup Speech to Text with Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
 -  Note that you will have to use a separate option for TTS such as Azure, System Speech or FonixTalk
 
+## Vosk
+- New STT method "Vosk" (UN-TESTED)
+    - Vosk has been added for testing purposes. I have never been able to get Vosk to recognize very well, if you have good results/ know how to get good results let me know
+    - Download models (here)[https://alphacephei.com/vosk/models] 
+    - Recommended models:
+        - Best / High Ram usage [vosk-model-en-us-0.22](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22.zip)
+        - Average  [vosk-model-en-us-daanzu-20200905](https://alphacephei.com/vosk/models/vosk-model-en-us-daanzu-20200905.zip)
+        - Weakest / Low RAM usage [vosk-model-en-us-0.22-lgraph](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22-lgraph.zip)
+    - Add the files from the chosen model to the "model" folder 
+![image](https://user-images.githubusercontent.com/101527472/210154910-eb7ccb67-d78d-4738-86ed-ef8c7ff7d2c8.png)
+    -  known bug: If you try using Vosk without having a model in the folder the program will crash, caused by System.AccessViolationException: 'Attempted to read or write protected memory. This is often an indication that other memory is corrupt.'
+
+
 # Spotify / Windows Media Integration
 -  [Spotify integration setup guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Media-Setup)
     - Used to display the details of the song you are listening to in text
