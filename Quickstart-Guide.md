@@ -40,7 +40,7 @@ This video just runs through most of the instructions for basic setup and speech
 
 ### Vosk (Recommended Azure Alternative) 
 - New STT method "Vosk"
-    - Download models (here)[https://alphacephei.com/vosk/models] 
+    - Download models [here](https://alphacephei.com/vosk/models)
     - Recommended models:
         - Best / High Ram usage [vosk-model-en-us-0.22](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22.zip)
         - Average  [vosk-model-en-us-daanzu-20200905](https://alphacephei.com/vosk/models/vosk-model-en-us-daanzu-20200905.zip)
