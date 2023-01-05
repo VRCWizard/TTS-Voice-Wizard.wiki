@@ -1,5 +1,5 @@
 # What does DeepL do in TTS Voice Wizard?
-DeepL Translation API is a method to translate text in TTS Voice Wizard. Azure Text to Text translation pricing is not the best that's why TTS Voice Wizard only uses Azure's Speech to Text translations (which have better pricing for some reason). So DeepL is an option to translate other text. for example when you press the "TTS" button or when using another method for speech recognition such as Vosk, System Speech or Web Captioner. 
+DeepL Translation API is a method to translate text in TTS Voice Wizard. Azure Text to Text translation pricing is not the best that's why TTS Voice Wizard only uses Azure's Speech to Text translations (which have better pricing for some reason). So DeepL is an option to translate other text. For example, when you press the "TTS" button or when using another method for speech recognition such as Vosk, System Speech or Web Captioner. 
 # How do I get DeepL for translating?
 - You can get DeepL for free from [here](https://www.deepl.com/pro-api?cta=header-pro-api) </br>
 
