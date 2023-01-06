@@ -34,7 +34,7 @@ This video just runs through most of the instructions for basic setup and speech
 
 -  [Setup Speech to Text and TTS using Windows built in System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
 
-### Web Captioner (Recommended Azure Alternative) 
+### Web Captioner
 -  [Setup Speech to Text with Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
 -  Note that you will have to use a separate option for TTS such as Azure, System Speech or FonixTalk
 
