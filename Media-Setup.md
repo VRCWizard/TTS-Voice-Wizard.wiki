@@ -9,6 +9,7 @@
 {title}
 {artist}
 {source}
+{pause}
 ```
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
 ```
@@ -55,6 +56,8 @@ Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/T
 {durationMinutes}
 {progressHours}
 {durationHours}
+{pause}
+{spotifyVolume}
 ```
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
 ```
