@@ -26,7 +26,7 @@ This video just runs through most of the instructions for basic setup and speech
 ## Playing Audio through your microphone
 - First, you will need to [download and set up a virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Virtual-Cable)
 - You will then need to change TTS Voice Wizard's **output device**  to the **virtual cable** allowing you to play the System Speech TTS through your microphone.
-- Consequently your microphone in other application like VRChat, Discord, Overwatch etc. would be the Virtual Cable
+- Consequently your microphone in other application like VRChat, Discord, Overwatch etc. would be the Virtual Cable.
 
 
 ## Speech Recognition Methods
