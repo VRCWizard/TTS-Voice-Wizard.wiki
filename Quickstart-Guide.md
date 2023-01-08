@@ -52,6 +52,9 @@ This video just runs through most of the instructions for basic setup and speech
 - No setup is required for the TTS methods unless you are using azure in which case you would follow the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#azure-recommended)
 - [Get information on the various TTS Methods](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/TTS-Methods)
 
+## How to get Text in VRChat
+-  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Text%20Setup.md)
+- Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with "text now showing in VRChat".
 
 ## Can I set hotkey on my controllers for Speech to Text?
 - This feature is not avaliable as apart of this ATM but you can use this handy program! <br />
@@ -68,7 +71,7 @@ This video just runs through most of the instructions for basic setup and speech
 
 ## How to get Text in VRChat
 -  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Text%20Setup.md)
-- Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with Media Integration
+- Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with "text now showing in VRChat".
 
 
 
