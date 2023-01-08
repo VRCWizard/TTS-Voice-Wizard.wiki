@@ -47,21 +47,8 @@ This video just runs through most of the instructions for basic setup and speech
 - A great alternative to Azure if you don't have much ram to spare for Vosk.
 
 ## TTS Methods
-
-### System Speech
-- The default, it uses which ever voices are downloaded on your Windows Computer
-- You can get more voices from Windows Settings > Time & language > Speech > Manage voices > Add voices
-
-### Azure for TTS
-- Follow the [above guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide/_edit#azure-recommended) to setup both Azure recognition and gain access to the Azure TTS Voices
-### TikTok
-- Tiktok voices made possible by Weilbyte's Tiktok TTS endpoint
-    - [tiktok-tts](https://github.com/Weilbyte/tiktok-tts)
-    - https://weilbyte.github.io/tiktok-tts/
-
-### FonixTalk
-- Moonbase Alpha like voices made possble by the FonixTalk TTS engine .NET wrapper.
-    - [Sharptalk](https://github.com/whatsecretproject/SharpTalk) 
+- No setup is required for the TTS methods unless you are using azure in which case you would follow the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide/_edit#azure-recommended)
+- [Get information on the various TTS Methods](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/TTS-Methods)
 
 
 ## How to get Text in VRChat
