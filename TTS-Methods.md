@@ -6,6 +6,7 @@
 
 ### Azure for TTS
 - Follow the [Azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide/_edit#azure-recommended) to setup both Azure recognition and gain access to the Azure TTS Voices
+
 ### TikTok
 - Tiktok voices made possible by Weilbyte's Tiktok TTS endpoint
     - [tiktok-tts](https://github.com/Weilbyte/tiktok-tts)
@@ -14,3 +15,4 @@
 ### FonixTalk
 - Moonbase Alpha like voices made possble by the FonixTalk TTS engine .NET wrapper.
     - [Sharptalk](https://github.com/whatsecretproject/SharpTalk) 
+- Only works with x86 version of TTS Voice Wizard
