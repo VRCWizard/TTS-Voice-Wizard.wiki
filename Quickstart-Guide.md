@@ -23,19 +23,12 @@ This video just runs through most of the instructions for basic setup and speech
 ### Azure (Recommended)
 -  [Setup Speech to Text and TTS with Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
     - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
-
+-  Azure has monthly limits, if you reach the monthly limits then the feature you reached the limit on will cease to function. The monthly limits are more than enough unless you are extra talkative and plan to use continuous recognition.
+-  Azure has better TTS voices and Speech recognition ability than the other speech recognition methods
 
 ### System Speech
-- If you don't want to setup / use the Azure Cognitive Speech Services you can use your windows build in speech to text and text to speech engine. <br />
-- What's the difference you may ask?
-    -  Azure can cost money if used too often but is just fine and can be used completely free for most moderate users (information about avoiding azure charges can be found in the Azure guide above as well as pinned in the announcements section of the discord server)
-    -  Azure has better TTS voices and Speech recognition ability as demonstrated in the video above
-
--  [Setup Speech to Text and TTS using Windows built in System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
-
-### Web Captioner
--  [Setup Speech to Text with Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
--  Note that you will have to use a separate option for TTS such as Azure, System Speech or FonixTalk
+- [Setup Speech to Text and TTS using Windows built in System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
+- This method is the default and has the worst recognition capabilities. 
 
 ### Vosk (Recommended Azure Alternative) 
 - New STT method "Vosk"
@@ -47,6 +40,10 @@ This video just runs through most of the instructions for basic setup and speech
     - After downloading the model you wish to use, extract it and select the your model folder in vosk settings
 ![image](https://user-images.githubusercontent.com/101527472/210264680-49285000-214a-4f61-b532-463c73e30f62.png)
     -  known bug: If you try using Vosk without having a model in the folder the program will crash, caused by System.AccessViolationException: 'Attempted to read or write protected memory. This is often an indication that other memory is corrupt.'
+
+### Web Captioner
+-  [Setup Speech to Text with Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
+- A great alternative to Azure if you don't have much ram to spare for Vosk.
 
 
 # Spotify / Windows Media Integration
