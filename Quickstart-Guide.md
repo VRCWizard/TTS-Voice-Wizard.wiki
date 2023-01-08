@@ -20,6 +20,12 @@ This video just runs through most of the instructions for basic setup and speech
 
 # Speech to Text and TTS
 
+## Playing Audio through your microphone
+- First, you will need to [download and set up a virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Virtual%20Cable%20Setup.md)
+- You will then need to change TTS Voice Wizard's **output device**  to the **virtual cable** allowing you to play the System Speech TTS through your microphone.
+
+## Speech Recognition Methods
+
 ### Azure (Recommended)
 - Setup Speech to Text and TTS with [Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
     - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
@@ -36,6 +42,24 @@ This video just runs through most of the instructions for basic setup and speech
 ### Web Captioner
 - Setup Speech to Text with [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
 - A great alternative to Azure if you don't have much ram to spare for Vosk.
+
+## TTS Methods
+
+### System Speech
+- The default, it uses which ever voices are downloaded on your Windows Computer
+- You can get more voices from Windows Settings > Time & language > Speech > Manage voices > Add voices
+
+### Azure for TTS
+- Follow the above guide to setup both Azure recognition and gain access to the Azure TTS Voices
+### TikTok
+- Tiktok voices made possible by Weilbyte's Tiktok TTS endpoint
+    - [tiktok-tts](https://github.com/Weilbyte/tiktok-tts)
+    - https://weilbyte.github.io/tiktok-tts/
+
+### FonixTalk
+- Moonbase Alpha like voices made possble by the FonixTalk TTS engine .NET wrapper.
+    - [Sharptalk](https://github.com/whatsecretproject/SharpTalk) 
+
 
 
 # Spotify / Windows Media Integration
