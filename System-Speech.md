@@ -1,4 +1,4 @@
-# Windows Built-In System Speech (Ignore if using Microsoft Azure Key)
+# Windows Built-In System Speech
 - If you don't want to setup / use the Azure Cognitive Speech Services you can use your windows build in speech to text and text to speech engine by default. <br />
    
 
