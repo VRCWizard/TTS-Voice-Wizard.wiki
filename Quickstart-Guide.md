@@ -21,28 +21,20 @@ This video just runs through most of the instructions for basic setup and speech
 # Speech to Text and TTS
 
 ### Azure (Recommended)
--  [Setup Speech to Text and TTS with Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
+- Setup Speech to Text and TTS with [Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
     - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
--  Azure has monthly limits, if you reach the monthly limits then the feature you reached the limit on will cease to function. The monthly limits are more than enough unless you are extra talkative and plan to use continuous recognition.
--  Azure has better TTS voices and Speech recognition ability than the other speech recognition methods
+- Azure has monthly limits, if you reach the monthly limits then the feature you reached the limit on will cease to function. The monthly limits are more than enough unless you are extra talkative and plan to use continuous recognition.
+- Azure has better TTS voices and Speech recognition ability than the other speech recognition methods
 
 ### System Speech
-- [Setup Speech to Text and TTS using Windows built in System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
+- Setup Speech to Text with [System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
 - This method is the default and has the worst recognition capabilities. 
 
 ### Vosk (Recommended Azure Alternative) 
-- New STT method "Vosk"
-    - Download models [here](https://alphacephei.com/vosk/models)
-    - Recommended models:
-        - Best / High Ram usage [vosk-model-en-us-0.22](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22.zip)
-        - Average  [vosk-model-en-us-daanzu-20200905](https://alphacephei.com/vosk/models/vosk-model-en-us-daanzu-20200905.zip)
-        - Weakest / Low RAM usage [vosk-model-en-us-0.22-lgraph](https://alphacephei.com/vosk/models/vosk-model-en-us-0.22-lgraph.zip)
-    - After downloading the model you wish to use, extract it and select the your model folder in vosk settings
-![image](https://user-images.githubusercontent.com/101527472/210264680-49285000-214a-4f61-b532-463c73e30f62.png)
-    -  known bug: If you try using Vosk without having a model in the folder the program will crash, caused by System.AccessViolationException: 'Attempted to read or write protected memory. This is often an indication that other memory is corrupt.'
+- Setup Speech to Text with [Vosk](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Vosk)
 
 ### Web Captioner
--  [Setup Speech to Text with Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
+- Setup Speech to Text with [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
 - A great alternative to Azure if you don't have much ram to spare for Vosk.
 
 
