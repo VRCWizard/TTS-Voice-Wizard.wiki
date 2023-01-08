@@ -18,6 +18,10 @@
 This video just runs through most of the instructions for basic setup and speech setup.
 
 # Speech to Text and TTS
+- Convert Speech to Text to send through OSC (to VRChat or anywhere else)
+- Text to Speech
+- Do Speech to Text which is then converted to Text to Speech
+
 
 ## Playing Audio through your microphone
 - First, you will need to [download and set up a virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Virtual%20Cable%20Setup.md)
@@ -49,7 +53,7 @@ This video just runs through most of the instructions for basic setup and speech
 - You can get more voices from Windows Settings > Time & language > Speech > Manage voices > Add voices
 
 ### Azure for TTS
-- Follow the above guide to setup both Azure recognition and gain access to the Azure TTS Voices
+- Follow the [above guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide/_edit#azure-recommended) to setup both Azure recognition and gain access to the Azure TTS Voices
 ### TikTok
 - Tiktok voices made possible by Weilbyte's Tiktok TTS endpoint
     - [tiktok-tts](https://github.com/Weilbyte/tiktok-tts)
