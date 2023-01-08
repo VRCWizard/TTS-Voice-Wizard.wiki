@@ -63,8 +63,8 @@ This video just runs through most of the instructions for basic setup and speech
 
 
 
-# Spotify / Windows Media Integration
--  [Spotify integration setup guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Media-Setup)
+# Spotify / Windows Media Integration for VRChat
+-  [Media integration setup guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Media-Setup)
     - Used to display the details of the song you are listening to in text
 
 ![image](https://user-images.githubusercontent.com/101527472/189490765-b0ed4d51-ebb9-4368-8083-cb1fadf224ad.png)
