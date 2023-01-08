@@ -1,4 +1,5 @@
-## TTS Methods
+## Text to Speech Modes
+
 
 ### System Speech
 - The default, it uses which ever voices are downloaded on your Windows Computer
@@ -16,3 +17,5 @@
 - Moonbase Alpha like voices made possble by the FonixTalk TTS engine .NET wrapper.
     - [Sharptalk](https://github.com/whatsecretproject/SharpTalk) 
 - Only works with x86 version of TTS Voice Wizard
+
+![image](https://user-images.githubusercontent.com/101527472/211221054-2f10bf52-a621-4310-94e4-de1ee58ffb0e.png)
