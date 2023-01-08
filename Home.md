@@ -1,2 +1,2 @@
 - Go to the [Quickstart Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide) to learn how to set up TTS Voice Wizard!
-- Check out pages to find guides documentations for specific features, you can even search pages for keywords.
+- Check out pages to find guides / documentation for specific features, you can even search pages for keywords.
