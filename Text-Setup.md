@@ -1,6 +1,7 @@
 # How to get Text in VRChat
 -  Make sure to turn on OSC from the VRChat radial menu <br />
-![EnableOSC (1)](https://user-images.githubusercontent.com/101527472/189733533-957f6e92-ebba-4c67-b857-f1abac9d0eb3.gif)
+![EnableOSC (1)](https://user-images.githubusercontent.com/101527472/189733533-957f6e92-ebba-4c67-b857-f1abac9d0eb3.gif) </br>
+<br> (Gif borrowed from [KillFrenzyAvatarText](https://github.com/killfrenzy96/KillFrenzyAvatarText/))</br>
 - Both text output options are on by default in TTS Voice Wizard > Settings > Text Ouput 
     - So you don't have to mess with this
 ![image](https://user-images.githubusercontent.com/101527472/198512265-3c8c51a6-2715-4abd-893b-4cdd6152e844.png)
