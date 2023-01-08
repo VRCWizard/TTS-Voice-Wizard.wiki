@@ -32,14 +32,6 @@ or <br />
 ![image](https://user-images.githubusercontent.com/101527472/188167519-2861d865-6e76-41d9-b6c2-965993b553e7.png)
 
 
-# How to output TTS through a microphone?
-
-- Follow this small [guide on downloading your virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Virtual%20Cable%20Setup.md)
-
-- You will then need change the Apps **Output Device**  to the **Virtual Cable** which will allow you to play the TTS though your microphone.<br/>
-**---SETTINGS HAVE BEEN MOVED TO THE NEW AUDIO SETTINGS TAB---**
-![image](https://user-images.githubusercontent.com/101527472/207146096-ab971f43-c3b1-41e3-b9d0-8141c450edcb.png)
-
 # Features 
 
 ### Text to Speech Tab
@@ -62,11 +54,3 @@ VRChat, Sippbox, Poiyomi, Pogchamp, Suss E Baka
     - WARNING: You will quickly use up your free azure limit with this feature enabled.
 
 
-
-# How to get Text in VRChat
--  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Text%20Setup.md)
-
-# Can I set hotkey on my controllers?
-- This feature is not avaliable as apart of this ATM but you can use this handy program! <br />
-    - [App to bind key combinations to your VR controller](https://github.com/BOLL7708/OpenVR2Key) <br />
-- Make sure TTSVoiceWizard is not running then set a button to "ctrl + g" (if app is running it will steal the input)<br />
