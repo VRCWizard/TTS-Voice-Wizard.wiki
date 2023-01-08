@@ -13,3 +13,7 @@ Control Panel > Sound > Recording > Select the Virtual Cable Output > Properties
 
 - Your microphone/input device for TTSVoiceWizard should be whatever microphone you normally use!
 - In the application you want the audio to play in, like VRChat or Discord you will set your microphone to the virtual cable!
+
+- Example photo with TTS Voice Wizard and Discord
+![image](https://user-images.githubusercontent.com/101527472/211221581-7051baf6-297a-42cc-ad83-7513e5a0c4b8.png)
+
