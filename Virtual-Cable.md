@@ -17,3 +17,7 @@ Control Panel > Sound > Recording > Select the Virtual Cable Output > Properties
 - Example photo with TTS Voice Wizard and Discord
 ![image](https://user-images.githubusercontent.com/101527472/211221581-7051baf6-297a-42cc-ad83-7513e5a0c4b8.png)
 
+- Example photo with TTS Voice Wizard and VRChat
+![image](https://user-images.githubusercontent.com/101527472/211913998-2dba34f6-c1a2-4d5a-a992-cde38e002147.png)
+
+
