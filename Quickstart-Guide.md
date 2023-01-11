@@ -30,7 +30,7 @@ This video just runs through most of the instructions for basic setup and speech
 
 
 ## Speech Recognition Methods
-
+- Change the speech to text method from Settings > Audio > Speech to Text
 ### Azure (Recommended)
 - Setup Speech to Text and TTS with [Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
     - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
