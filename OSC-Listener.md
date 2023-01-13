@@ -7,7 +7,7 @@
           -   {leftControllerBattery}
           -   {rightControllerBattery}
           -   {averageControllerBattery}
-  - Change the port that XSOverlay sends to from VRChat (9000) to TTS Voice Wizard (4026 or what ever you changed to receive port to) 
+  - Change the port that XSOverlay sends to from VRChat (9000) to TTS Voice Wizard (4026 or what ever you changed the receive port to) 
 ![image](https://user-images.githubusercontent.com/101527472/193479576-d97fdd43-74a9-4286-9c68-ae6ae12c1bf4.png)
 ![image](https://user-images.githubusercontent.com/101527472/193479591-6b46d2a5-625a-4b37-bfa5-3e0a0ca28d83.png)
   - Press the Activate OSC Listener Button
