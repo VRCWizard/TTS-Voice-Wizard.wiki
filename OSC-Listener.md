@@ -7,7 +7,11 @@
           -   {leftControllerBattery}
           -   {rightControllerBattery}
           -   {averageControllerBattery}
-  - Change the port that XSOverlay sends to from VRChat (9000) to TTS Voice Wizard (4026 or what ever you changed the receive port to) 
+  - Change the port that XSOverlay sends to from VRChat (9000) to TTS Voice Wizard (4026) 
+      - If you don't know what you are doing please don't change TTS Voice Wizard's port from 4026
+      - Most people INCORRECTLY change TTS Voice Wizard's OSC Listener Receive port to 9000, which is what you should not do!
+      - You want to change the external application (HRToVRChat or XSOverlay) to 4026 from 9000 so it sends to TTS Voice Wizard instead of VRChat
+
 ![image](https://user-images.githubusercontent.com/101527472/193479576-d97fdd43-74a9-4286-9c68-ae6ae12c1bf4.png)
 ![image](https://user-images.githubusercontent.com/101527472/193479591-6b46d2a5-625a-4b37-bfa5-3e0a0ca28d83.png)
   - Press the Activate OSC Listener Button
@@ -27,5 +31,10 @@ Quest controller battery life is not supported with XSOverlay as shown in this i
 
 # How to connect HRtoVRChat_OSC heartrate OSC data 
 - https://github.com/200Tigersbloxed/HRtoVRChat_OSC
-    - only thing you would change in the setup process is for port in HRtoVRChat_OSC it should be changed to TTS Voice Wizard (4026 or what ever you changed to receive port to)
+    - only thing you would change in the setup process is for port in HRtoVRChat_OSC it should be changed to TTS Voice Wizard (4026 or what ever you changed to receive port to) </br>
+
+![image](https://user-images.githubusercontent.com/101527472/212259695-e9f289a4-03bd-468c-811c-f6f6d13f904b.png)
+![image](https://user-images.githubusercontent.com/101527472/212259763-4ea0dc48-884c-4b0b-9961-92b9a2f154c9.png)
+
+
 - You can also use my modified https://github.com/VRCWizard/vrc-osc-miband-hrm-TTSVoiceWizard-compatible
