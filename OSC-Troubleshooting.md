@@ -1,6 +1,6 @@
 ## Troubleshooting
 
-- If you just added something OSC related to your avatar or are trying to use the VRChat chatbox for the first time you may run into the issues. Parameters may appear to be updating in the osc debug but not on your avatar / the chatbox.
+- If you just added something OSC related to your avatar or are trying to use the VRChat chatbox for the first time you may run into this issues. Parameters may appear to be updating in the osc debug but not on your avatar / the chatbox.
 
 - If OSC is not working try resetting the OSC folder by clicking the **Reset Config** button from the VRChat radial menu next to **Enable OSC** 
 - After turning on OSC for the first time you may need to restart VRChat for it to work properly so try that next!  
