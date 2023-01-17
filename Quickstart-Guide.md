@@ -71,7 +71,7 @@ This video just runs through most of the instructions for basic setup and speech
 
 ## How to get Text in VRChat
 -  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Text%20Setup.md)
-- Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with "text now showing in VRChat".
+- Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with "text not showing in VRChat".
 
 
 
