@@ -1,4 +1,4 @@
-- New STT method "Vosk"
+- STT method "Vosk"
     - Download models below or from the official website [here](https://alphacephei.com/vosk/models) (avoid 0.22 models, they have an issue with repeating "the" when nothing is spoken)
     - Recommended models:
         - High RAM usage model download: [vosk-model-en-us-0.42-gigaspeech](https://alphacephei.com/vosk/models/vosk-model-en-us-0.42-gigaspeech.zip)
