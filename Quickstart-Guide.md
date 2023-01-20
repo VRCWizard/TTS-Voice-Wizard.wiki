@@ -69,7 +69,7 @@ This video just runs through most of the instructions for basic setup and speech
 ![image](https://user-images.githubusercontent.com/101527472/189490765-b0ed4d51-ebb9-4368-8083-cb1fadf224ad.png)
 
 # OBS Text for Streaming and Recording Videos
-- Go to OBS, create a text source then press tick "Read from file" then select "Text4OBS.txt" located in the TTS Voice Wizard download folder.
+- Go to OBS, create a text source then tick "Read from file" then select "Text4OBS.txt" located in the TTS Voice Wizard download folder.
     - Note that this feature will not work if you disable outputting transcript to log
 
 ![image](https://user-images.githubusercontent.com/101527472/213609633-90624707-c358-43a5-8169-08783c7f5fb2.png)
