@@ -50,7 +50,7 @@
 - Type this command replacing the <PID> with the one you just found
 ``` tasklist | findstr <PID>  ```
 - If what is returned is not VRChat that means you incorrectly set another program to listen on port 9000! (VRChat receives/listens on port 9000 and sends on port 9001)
-    - If nothing is returned and you can not find the process using 9000 then VRChat is defaulting to a random port and you may need to change it to a fixed port, if you are having this issue join the discord for help. (Solution reference "[Solved] Unnamed Process using potrt 9000" in #help channel)
+    - If nothing is returned and you can not find the process using 9000 then VRChat is defaulting to a random port and you may need to change it to a fixed port, if you are having this issue join the discord for help. (Solution reference "[Solved] Unnamed Process using port 9000" in #help channel)
 - If you are still having trouble, make a help post in the [Discord Server](https://discord.gg/YjgR9SWPnW)
 
 ###  Specific To TTS Voice Wizard
