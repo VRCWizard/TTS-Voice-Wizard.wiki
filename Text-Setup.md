@@ -29,7 +29,7 @@
 ![image](https://user-images.githubusercontent.com/101527472/213926548-8e395e6a-1f06-4ab0-a08e-d4d125b3f83b.png)
 
 
-### OSC Debug shows parameters
+### OSC Debug shows parameters (SOLUTION TO MOST CASES)
 - If the OSC debug shows parameters then the rest of these steps should work for you. 
 - If Chatbox is not working try resetting the OSC folder by clicking the **Reset Config** button from the VRChat radial menu next to **Enable OSC** 
     - After turning on OSC for the first time you may need to restart VRChat for it to work properly.
@@ -65,6 +65,15 @@
 - If you don't know what you are doing then do not change Receive Port on the OSC Listener Tab, it is 4026 by default. (It should not be 9000 or 90001)
 
 ![image](https://user-images.githubusercontent.com/101527472/213927522-595d8550-a710-481f-84f3-4f66017f4aea.png)
+
+- Make sure that you didn't turn off Send Text to VRChat for the text method you are using in settings.
+
+![image](https://user-images.githubusercontent.com/101527472/213928128-87ac94e0-ca20-4936-9a4a-0bf6598010df.png)
+
+![image](https://user-images.githubusercontent.com/101527472/213928110-ab5cbe05-9679-4884-8a62-3317a1170175.png)
+
+
+
 
 
 
