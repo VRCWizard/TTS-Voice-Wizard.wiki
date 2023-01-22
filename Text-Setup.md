@@ -42,9 +42,10 @@
 
 ### OSC Debug Empty
 
-- If the OSC Debug appears to be empty then open console/terminal on your windows machine.
+- If the OSC Debug appears to be empty then it is possible another program other than VRChat is listening on port 9000
+- Open console/terminal on your windows machine.
 - Type ``` netstat -aon | findstr 9000  ``` into console
-- scroll past TCP ports to find UDP ports 
+- Scroll past TCP ports to find UDP ports 
 ![image](https://user-images.githubusercontent.com/101527472/213927111-c0b50e1f-14c9-4240-b8c6-818d08d2cc91.png)
 - Type this command replacing the <PID> with the one you just found
 ``` tasklist | findstr <PID>  ```
