@@ -38,3 +38,6 @@ Quest controller battery life is not supported with XSOverlay as shown in this i
 
 
 - You can also use my modified https://github.com/VRCWizard/vrc-osc-miband-hrm-TTSVoiceWizard-compatible
+
+- Once you have OSC Listener enabled and your Heartrate app running and sending to TTS Voice Wizard you can either use the default output by turning on **Output Heartrate** or set up the media integration tab like so
+![image](https://user-images.githubusercontent.com/101527472/213950293-cf5616a9-f958-4c5b-a1e9-228de7a994c3.png)
