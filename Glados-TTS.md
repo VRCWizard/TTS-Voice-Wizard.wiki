@@ -1,1 +1,1 @@
-information not added yet.
+Detailed Information and Instructions not created yet, although power users should be able to set it up from here with few additional instructions: https://github.com/VRCWizard/glados-tts-voice-wizard
