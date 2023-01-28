@@ -1,3 +1,5 @@
+Glados TTS is a python script that locally runs in the background that TTS Voice Wizard makes get requests to for a base64 string of audio.
+
 Detailed information and instructions not created yet, although power users should be able to set it up from here with few additional instructions: https://github.com/VRCWizard/glados-tts-voice-wizard
 
 ### Troubleshooting
