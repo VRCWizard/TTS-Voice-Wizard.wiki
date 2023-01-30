@@ -49,7 +49,7 @@ This video just runs through most of the instructions for basic setup and speech
 - A great alternative to Azure if you don't have much ram to spare for Vosk.
 
 ## TTS Methods
-- Setup is required [GladosTTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) and Azure TTS which you can set up from the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#azure-recommended)
+- Setup is required [Glados TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) and Azure TTS which you can set up from the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#azure-recommended)
 - [Get information on the various TTS Methods](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/TTS-Methods)
 
 ## How to get Text in VRChat
