@@ -18,4 +18,8 @@
     - [Sharptalk](https://github.com/whatsecretproject/SharpTalk) 
 - Only works with x86 version of TTS Voice Wizard
 
+### Glados
+You can follow the guide [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) for instructions on using the Glados TTS Voice.
+
+
 ![image](https://user-images.githubusercontent.com/101527472/211221054-2f10bf52-a621-4310-94e4-de1ee58ffb0e.png)
