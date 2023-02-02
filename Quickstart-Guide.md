@@ -56,10 +56,11 @@ This video just runs through most of the instructions for basic setup and speech
 -  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup)
 - Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with "text now showing in VRChat".
 
-## Can I set hotkey on my controllers for Speech to Text?
-- This feature is not avaliable as apart of this ATM but you can use this handy program! <br />
+## Can I set hotkey on my VR controllers or mouse for Speech to Text?
+- This feature is not available as apart of this ATM but you can use this handy program! <br />
     - [App to bind key combinations to your VR controller](https://github.com/BOLL7708/OpenVR2Key) <br />
 - Make sure TTSVoiceWizard is not running then set a button to "ctrl + g" (if app is running it will steal the input)<br />
+- [App to bind key combinations to your mouse](https://www.youtube.com/watch?v=yAnf3rSjxVo)
 
 
 
