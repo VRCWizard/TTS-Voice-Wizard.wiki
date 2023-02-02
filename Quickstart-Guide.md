@@ -53,7 +53,7 @@ This video just runs through most of the instructions for basic setup and speech
 - [Get information on the various TTS Methods](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/TTS-Methods)
 
 ## How to get Text in VRChat
--  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Text%20Setup.md)
+-  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup)
 - Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with "text now showing in VRChat".
 
 ## Can I set hotkey on my controllers for Speech to Text?
@@ -77,7 +77,7 @@ This video just runs through most of the instructions for basic setup and speech
 - Optionally, you can use TTS Voice Wizard's built in Popup Green Screen Text Window with OBS Chroma Key set to green but it is not as customizable.
 
 ## How to get Text in VRChat
--  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/blob/main/Extra%20Guides/Text%20Setup.md)
+-  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup)
 - Checkout the [troubleshooting info](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup#troubleshooting) before asking for help with "text not showing in VRChat".
 
 
