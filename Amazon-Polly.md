@@ -1,1 +1,6 @@
-stuff
+- Amazon Polly Voices (enjoy your iconic vtuber voices like "ivy" and "justin")
+    - Note: Unlike azure, amazon polly is not always free, upon using an amazon polly free account for the first time you get free usage each month for 12 months after that you can no longer use it for free.
+    - Amazon Polly main page: https://aws.amazon.com/polly/
+    - How to get Key and Secret Key: https://youtu.be/VtuXrzfGLKQ?t=60
+    - Regions: https://docs.aws.amazon.com/general/latest/gr/rande.html
+    - pricing info: https://aws.amazon.com/polly/pricing/
