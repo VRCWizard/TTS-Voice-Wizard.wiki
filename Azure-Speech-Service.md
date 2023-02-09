@@ -43,6 +43,7 @@ or <br />
     - Speak to text hours and translation hours are separate you get 5 hours each
         - Pro Tip: You can technically use all your 5 for your free monthly speak to text hours and then use **Translation Language** set to your Spoken Language for an extra 5 extra hours
 ### Azure Settings
+- Profanity filter is on by default turn it off in azure settings.
 - **Dictionary** takes advantage of Azure's Phrase List feature to allow users to add new words to be recognized.
     - For instance, it can be used for words like "Pogchamp" or user names that Azure wouldn't know otherwise
     - Separate different words or phrases with commas.
