@@ -3,6 +3,6 @@
 
 * recommended model download: [ggml-medium.en.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/resolve/main/ggml-medium.en.bin)
 
-* known bug: I have noticed weird repeating issue using ggml-medium.bin (not ggml-medium.en.bin which is the recommended one), no other models have been tested at this time
+* known bug: I have noticed weird repeating issue which occurs seemingly at random. Sometime it repeats the first phrase you spoke multiple times. Stopping and restarting whisper will fix this (may have to do it multiple times)
 
 * More information and other available models [here](https://huggingface.co/datasets/ggerganov/whisper.cpp)
