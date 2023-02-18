@@ -29,32 +29,32 @@ This video just runs through most of the instructions for basic setup and speech
 - Consequently your microphone in other application like VRChat, Discord, Overwatch etc. would be the Virtual Cable.
 
 
-## Speech Recognition Methods
+## 🎙️ Speech Recognition Methods
 - Change the speech to text method from Settings > Audio > Speech to Text
 
 ![image](https://user-images.githubusercontent.com/101527472/219900481-b932ca37-4f67-441f-9ac5-cde7b27883ab.png)
 
-#### Azure (Recommended)
+#### 1. Azure (Recommended)
 - Setup Speech to Text and TTS with [Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
     - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
 - Azure has monthly limits, if you reach the monthly limits then the feature you reached the limit on will cease to function. The monthly limits are more than enough unless you are extra talkative and plan to use continuous recognition.
 - Azure has better TTS voices and Speech recognition ability than the other speech recognition methods
 
-#### System Speech
+#### 2. System Speech
 - Setup Speech to Text with [System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
 - This method is the default and has the worst recognition capabilities. 
 
-#### Vosk (Recommended Azure Alternative) 
+#### 3. Vosk (Recommended Azure Alternative) 
 - Setup Speech to Text with [Vosk](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Vosk)
 
-#### Web Captioner
+#### 4. Web Captioner
 - Setup Speech to Text with [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
 - A great alternative to Azure if you don't have much ram to spare for Vosk.
 
-#### Whisper (Experimental) 
+#### 5. Whisper (Experimental) 
 - Setup Speech to Text with [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper)
 
-## TTS Methods
+## 🔊 TTS Methods
 - Setup [Glados TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) 
 - Setup Azure TTS from the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#azure-recommended)
 - Setup [ElevenLabs TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)
@@ -76,6 +76,7 @@ This video just runs through most of the instructions for basic setup and speech
 # Spotify / Windows Media Integration for VRChat
 -  [Media integration setup guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Media-Setup)
     - Used to display the details of the song you are listening to in text
+
 ![image](https://user-images.githubusercontent.com/101527472/189490765-b0ed4d51-ebb9-4368-8083-cb1fadf224ad.png)
 
 # OBS Text for Streaming and Recording Videos
