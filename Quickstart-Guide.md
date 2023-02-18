@@ -31,24 +31,27 @@ This video just runs through most of the instructions for basic setup and speech
 
 ## Speech Recognition Methods
 - Change the speech to text method from Settings > Audio > Speech to Text
-### Azure (Recommended)
+
+![image](https://user-images.githubusercontent.com/101527472/219900481-b932ca37-4f67-441f-9ac5-cde7b27883ab.png)
+
+#### Azure (Recommended)
 - Setup Speech to Text and TTS with [Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
     - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
 - Azure has monthly limits, if you reach the monthly limits then the feature you reached the limit on will cease to function. The monthly limits are more than enough unless you are extra talkative and plan to use continuous recognition.
 - Azure has better TTS voices and Speech recognition ability than the other speech recognition methods
 
-### System Speech
+#### System Speech
 - Setup Speech to Text with [System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
 - This method is the default and has the worst recognition capabilities. 
 
-### Vosk (Recommended Azure Alternative) 
+#### Vosk (Recommended Azure Alternative) 
 - Setup Speech to Text with [Vosk](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Vosk)
 
-### Web Captioner
+#### Web Captioner
 - Setup Speech to Text with [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
 - A great alternative to Azure if you don't have much ram to spare for Vosk.
 
-### Whisper (Experimental) 
+#### Whisper (Experimental) 
 - Setup Speech to Text with [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper)
 
 ## TTS Methods
