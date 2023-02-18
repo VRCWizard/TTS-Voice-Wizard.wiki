@@ -48,9 +48,14 @@ This video just runs through most of the instructions for basic setup and speech
 - Setup Speech to Text with [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
 - A great alternative to Azure if you don't have much ram to spare for Vosk.
 
+### Whisper (Experimental) 
+- Setup Speech to Text with [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper)
+
 ## TTS Methods
-- Setup is required for [Glados TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) and Azure TTS which you can set up from the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#azure-recommended)
-- [Get information on the various TTS Methods](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/TTS-Methods)
+- Setup [Glados TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) 
+- Setup Azure TTS from the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#azure-recommended)
+- Setup [ElevenLabs TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)
+- [Get more information on the various TTS Methods](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/TTS-Methods)
 
 ## How to get Text in VRChat
 -  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup)
