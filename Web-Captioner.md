@@ -7,11 +7,11 @@
 
 -  Go to https://webcaptioner.com/captioner 
 -  Settings (bottom right) > Channels > Webhook
--  Set 'http://localhost:8080/' **(IN THE LATEST PRERELEASE THIS NUMBER WAS CHANGED TO 'http://localhost:54026/' )** as the Webhook URL and experiment with different chunking values (I recommend a large value so it only sends when you finish talking). 
+-  Set 'http://localhost:54026/' as the Webhook URL and experiment with different chunking values (I recommend a large value so it only sends when you finish talking). 
 -  Now you're all set to click 'Start Captioning' in Web Captioner
 -  Note that you will have to use a separate option for TTS such as Azure, System Speech, Tiktok or FonixTalk
 
-![image](https://user-images.githubusercontent.com/101527472/191544136-ef6d895e-4605-4b73-8362-7ba507e045c6.png)
+![image](https://user-images.githubusercontent.com/101527472/219952392-00bf29bb-3726-4372-8fa9-0ed9543581e1.png)
 
 - You can then enable speech to text to speech in TTS Voice Wizard and start captioning in Web Captioner
 ![image](https://user-images.githubusercontent.com/101527472/211923652-c34403b9-471c-4f4e-a9a2-e8c3271ef076.png)
