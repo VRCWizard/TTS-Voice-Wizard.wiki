@@ -11,10 +11,11 @@ This feature does not allow you to show your local time, GPU, CPU, RAM or... loc
 {artist}
 {source}
 {pause}
-{progressMinutes} (now available for windows media mode in pre-release 0.9.7.1)
-{durationMinutes} (now available for windows media mode in pre-release 0.9.7.1)
-{progressHours}   (now available for windows media mode in pre-release 0.9.7.1)
-{durationHours}   (now available for windows media mode in pre-release 0.9.7.1)
+{progressMinutes} 
+{durationMinutes} 
+{progressHours}   
+{durationHours}   
+{counter#} (# can be a number 1-4 and corresponds to that counter in the VRChat Listener tab)
 ```
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
 ```
