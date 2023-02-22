@@ -56,29 +56,29 @@ This video just runs through most of the instructions for basic setup and speech
 
 ## 🔊 TTS Methods
 
-#### System Speech
+#### 1. System Speech
 - The default, it uses which ever voices are downloaded on your Windows Computer
 - You can get more voices from Windows Settings > Time & language > Speech > Manage voices > Add voices
 
-#### Azure
+#### 2. Azure
 - Follow the [Azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide/#azure-recommended) to setup both Azure recognition and gain access to the Azure TTS Voices
 
-#### Amazon Polly
+#### 3. Amazon Polly
 - Create an Amazon Polly account and key to use these voices, more info [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Amazon-Polly)
 
-#### TikTok
+#### 4. TikTok
 - Tiktok voices made possible by Weilbyte's Tiktok TTS endpoint
 - This method works by default
 
-#### FonixTalk
+#### 5. FonixTalk
 - Moonbase Alpha like voices made possble by the FonixTalk TTS engine .NET wrapper.
     - [Sharptalk](https://github.com/whatsecretproject/SharpTalk) 
 - Only works with x86 version of TTS Voice Wizard
 
-#### Glados
+#### 6. Glados
 - You can follow the guide [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) for instructions on using the Glados TTS Voice.
 
-#### Eleven Labs
+#### 7. Eleven Labs
 - Setup [ElevenLabs TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)
 
 
@@ -108,7 +108,6 @@ This video just runs through most of the instructions for basic setup and speech
 
 ![image](https://user-images.githubusercontent.com/101527472/213609633-90624707-c358-43a5-8169-08783c7f5fb2.png)
 
-- Optionally, you can use TTS Voice Wizard's built in Popup Green Screen Text Window with OBS Chroma Key set to green but it is not as customizable.
 
 
 
