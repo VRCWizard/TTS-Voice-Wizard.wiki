@@ -55,10 +55,33 @@ This video just runs through most of the instructions for basic setup and speech
 - Setup Speech to Text with [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper)
 
 ## 🔊 TTS Methods
-- Setup [Glados TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) 
-- Setup Azure TTS from the [above azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#azure-recommended)
+
+#### System Speech
+- The default, it uses which ever voices are downloaded on your Windows Computer
+- You can get more voices from Windows Settings > Time & language > Speech > Manage voices > Add voices
+
+#### Azure
+- Follow the [Azure guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide/#azure-recommended) to setup both Azure recognition and gain access to the Azure TTS Voices
+
+#### Amazon Polly
+- Create an Amazon Polly account and key to use these voices, more info [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Amazon-Polly)
+
+#### TikTok
+- Tiktok voices made possible by Weilbyte's Tiktok TTS endpoint
+- This method works by default
+
+#### FonixTalk
+- Moonbase Alpha like voices made possble by the FonixTalk TTS engine .NET wrapper.
+    - [Sharptalk](https://github.com/whatsecretproject/SharpTalk) 
+- Only works with x86 version of TTS Voice Wizard
+
+#### Glados
+- You can follow the guide [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS) for instructions on using the Glados TTS Voice.
+
+#### Eleven Labs
 - Setup [ElevenLabs TTS](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)
-- [Get more information on the various TTS Methods](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/TTS-Methods)
+
+
 
 ## How to get Text in VRChat
 -  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup)
