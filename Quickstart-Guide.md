@@ -34,29 +34,19 @@ This video just runs through most of the instructions for basic setup and speech
 
 ![image](https://user-images.githubusercontent.com/101527472/219900481-b932ca37-4f67-441f-9ac5-cde7b27883ab.png)
 
-#### 1. Azure (Recommended)
-- Setup Speech to Text and TTS with [Microsoft Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) <br />
-    - all steps explained in the [setup guide video](https://www.youtube.com/watch?v=bGVs2ew08WY)
-- Azure has monthly limits, if you reach the monthly limits then the feature you reached the limit on will cease to function. The monthly limits are more than enough unless you are extra talkative and plan to use continuous recognition.
-- Azure has better TTS voices and Speech recognition ability than the other speech recognition methods
 
-#### 2. System Speech
-- Setup Speech to Text with [System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) <br />
-- This method is the default and has the worst recognition capabilities. 
+| Speech-to-Text Method  | Description | Free Pricing |
+| ------------- | ------------- | ------------- |
+| [System Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/System-Speech) | This method is the default and has the **worst recognition quality**. Although it can improved with [training](https://www.thewindowsclub.com/windows-speech-recognition-voice-training) and [editing the speech dictionary](https://www.tenforums.com/tutorials/120879-add-delete-prevent-edit-speech-dictionary-words-windows-10-a.html)  |  |
+| [Azure](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) | Great recognition quality without needing to sacrifice computational resources. Built in Translations | 5 speech recognition hours + 5 speech translation hours. This is actually much more than it seems when not using continuous recognition. (yes you can for example translate from english to english after your recognition hours run out for 10 total hours.) |
+| [Vosk](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Vosk) | Ok recognition quality at the cost of computational resources (CPU and RAM). Can have **higher recognition quality than Web Captioner** depending on model used. | Unlimited  |
+| [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) | Ok recognition quality using "Web Speech API" through Web Captioner. Only available on Google Chrome. Multi-Language support. | Unlimited  |
+| [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper) | AMAZING recognition quality at the cost of computational resources (GPU and RAM). Can have **higher recognition accuracy than Azure** depending on model used. | Unlimited |
 
-#### 3. Vosk (Recommended Azure Alternative) 
-- Setup Speech to Text with [Vosk](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Vosk)
-
-#### 4. Web Captioner
-- Setup Speech to Text with [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) <br />
-- A great alternative to Azure if you don't have much ram to spare for Vosk.
-
-#### 5. Whisper (Experimental) 
-- Setup Speech to Text with [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper)
 
 ## 🔊 TTS Methods
 
-| TTS Method  | Description | Free Character Pricing |
+| Text-to-Speech Method  | Description | Free Character Pricing |
 | ------------- | ------------- | ------------- |
 | System Speech  | This is the default. It used voices from the voice packages you have installed on your windows system.  | Unlimited |
 | [Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service)  | Realistic TTS Voices accessible via API  | 500k characters for free a month **FOREVER** |
@@ -64,7 +54,7 @@ This video just runs through most of the instructions for basic setup and speech
 | TikTok  | Voices accessible for free via the TikTok API (made possible by Weilbyte's Tiktok TTS endpoint). Best option if you are looking for high fidelity TTS voices to use without limits  |  Unlimited  |
 | FonixTalk  | Moonbase Alpha style voices only available with x86 version  | Unlimited |
 | [Glados](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS)  | Glados Voice (requires using Terminal commands to setup) |  Unlimited |
-| [Eleven Labs](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)  | Realistic TTS Voices accessible via API. You can also use any voices you clone in TTS Voice Wizard. (expensive pricing)  |   10k for free a month :( |
+| [Eleven Labs](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)  | Realistic TTS Voices accessible via API. You can also use any voices you clone in TTS Voice Wizard. (expensive pricing and privacy issues)  |   10k for free a month :( |
 
 
 ## How to get Text in VRChat
