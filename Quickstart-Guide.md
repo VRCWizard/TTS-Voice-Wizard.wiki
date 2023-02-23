@@ -50,10 +50,10 @@ This video is the quick start guide in video format.
 - Do Speech to Text which is then converted to Text to Speech
 
 
-## Playing Audio through your microphone
-- First, you will need to [download and set up a virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Virtual-Cable)
-- You will then need to change TTS Voice Wizard's **output device**  to the **virtual cable** allowing you to play the System Speech TTS through your microphone.
-- Consequently your microphone in other application like VRChat, Discord, Overwatch etc. would be the Virtual Cable.
+## Playing Audio Through Your Microphone
+1. First, you will need to [download and set up a virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Virtual-Cable)
+.2 You will then need to change TTS Voice Wizard's **output device**  to the **virtual cable** allowing you to play the System Speech TTS through your microphone.
+3. Consequently your microphone in other application like VRChat, Discord, Overwatch etc. would be the Virtual Cable.
 
 
 ## 🎙️ Speech Recognition Methods
@@ -96,7 +96,8 @@ This video is the quick start guide in video format.
 - This feature is not available as apart of this ATM but you can use this handy program! <br />
     - [App to bind key combinations to your VR controller](https://github.com/BOLL7708/OpenVR2Key) <br />
     - [App to bind key combinations to your mouse](https://www.youtube.com/watch?v=yAnf3rSjxVo)
-- Make sure TTSVoiceWizard is not running then set a button to "ctrl + g" (if app is running it will steal the input)<br />
+- Make sure TTSVoiceWizard is not running then set a button to "ctrl + g" (the default key bind) 
+    - Close TTS Voice Wizard before doing this, if it is running it will steal the input
 
 
 
