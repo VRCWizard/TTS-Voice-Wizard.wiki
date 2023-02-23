@@ -60,10 +60,10 @@ This video is the quick start guide in video format.
 - Change the speech to text method from Settings > Audio > Speech to Text
 
 <p align="center">
-  <img width="460" height="300" src="https://user-images.githubusercontent.com/101527472/219900481-b932ca37-4f67-441f-9ac5-cde7b27883ab.png">
+  <img  src="https://user-images.githubusercontent.com/101527472/219900481-b932ca37-4f67-441f-9ac5-cde7b27883ab.png">
 </p>
 
-- Each of these methods except system speech require some sort of setup (except system speech). Click the name of the Speech-to-Text Method to take you to its respective wiki page for more information.
+- Each of these methods require some sort of setup (except system speech). Click the name of the Speech-to-Text method to take you to its respective wiki page for more information.
 
 
 | Speech-to-Text Method  | Description | Free Pricing |
@@ -76,6 +76,14 @@ This video is the quick start guide in video format.
 
 
 ## 🔊 TTS Methods
+
+- Change and use various TTS methods from the **Text to Speech Tab**
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/101527472/221025655-874ca475-17d0-4078-8653-7e7e8c7f57a4.png">
+</p>
+
+- Some of these methods require some sort of setup. Click the name of the Text-to-Speech method to take you to its respective wiki page for more information.
 
 | Text-to-Speech Method  | Description | Free Character Pricing |
 | ------------- | ------------- | ------------- |
