@@ -1,21 +1,48 @@
+
+# Getting Started Video
+
+[![Getting Started with TTS Voice Wizard](https://user-images.githubusercontent.com/101527472/216428051-e7dda4a2-cb5c-48ab-b04f-73dd12bad23a.png)](https://youtu.be/n5nLnacVGu4 "Getting Started with TTS Voice Wizard")  <br />
+This video is the quick start guide in video format.
+
+
 # Installation
 
 
-- Download the latest version from [releases](https://github.com/VRCWizard/TTS-Voice-Wizard/releases) (it will be named something like TTSVoiceWizard-vx.x.x.zip, not the source code), unzip/extract the folder and run the .exe file (recommended to use **"latest"** release, not pre-release) <br />
+1. Download the latest version from [releases](https://github.com/VRCWizard/TTS-Voice-Wizard/releases) 
+    - it will be named something like TTSVoiceWizard-vX.X.X.zip (not the source code)
+    - It is recommend to download the latest release, not pre-release
+    - You can download the x64 or x86 version, the difference is that only the x86 version has access to FonixTalk (Moonbase Alpha) voices although some recognition methods (Vosk) may not work on the x86 version.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/101527472/221013595-ba45efa5-48f7-48ed-85f0-06a06ce4f302.png" /> 
+</p>
+
+2. Unzip/extract the files
+3. Run the .exe file 
 
 
-- It may ask you to install the missing framework for .Net upon running the .exe file.<br />
+<p align="center">
+<img src="https://user-images.githubusercontent.com/101527472/221012891-63903ada-ea00-4aeb-8a2a-60d0945d693a.png" /> 
+</p>
+
+
+4. It may ask you to install the missing framework for .Net upon running the .exe file
+    - If the popup does not appear and the application does not start use this [.Net Runtime Referral Link](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral)
+
+
+
+<p align="center">
 <img src="https://user-images.githubusercontent.com/101527472/161798516-682fba28-e549-40fe-83c3-2f1e0c18fd2f.png" width="500" height="200" /> <br />
+</p>
 
-- Download and run both the x64 and x86 versions for windows desktop apps.<br />
+5. Download and run both the x64 and x86 versions for windows desktop apps.<br />
+    - You actually only need the version (x64 or x86) for which ever version of the app you downloaded but downloading both is recommended incase you wish to use a different version in the future.
+
+<p align="center">
 <img src="https://user-images.githubusercontent.com/101527472/197399995-b96f4605-09c2-4ed4-b94f-8d395f0b0aff.png" width="800" height="400" /> <br />
+</p>
 
-- If the popup does not appear and the application does not start use this [.Net Runtime Referal Link](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral)
-- Microsoft Edge must be installed for this program to function properly
-### Setup Tutorial Video
 
-[![TTS Voice Wizard Setup Tutorial](https://user-images.githubusercontent.com/101527472/188194398-a3fe8745-b582-4319-af38-44363474090a.png)](https://www.youtube.com/watch?v=bGVs2ew08WY "TTS Voice Wizard Setup Tutorial")  <br />
-This video just runs through most of the instructions for basic setup and speech setup.
 
 # Speech to Text and TTS
 - Convert Speech to Text to send through OSC (to VRChat or anywhere else)
@@ -31,8 +58,12 @@ This video just runs through most of the instructions for basic setup and speech
 
 ## 🎙️ Speech Recognition Methods
 - Change the speech to text method from Settings > Audio > Speech to Text
+
+<p align="center">
+  <img width="460" height="300" src="https://user-images.githubusercontent.com/101527472/219900481-b932ca37-4f67-441f-9ac5-cde7b27883ab.png">
+</p>
+
 - Each of these methods except system speech require some sort of setup (except system speech). Click the name of the Speech-to-Text Method to take you to its respective wiki page for more information.
-![image](https://user-images.githubusercontent.com/101527472/219900481-b932ca37-4f67-441f-9ac5-cde7b27883ab.png)
 
 
 | Speech-to-Text Method  | Description | Free Pricing |
@@ -74,13 +105,20 @@ This video just runs through most of the instructions for basic setup and speech
 -  [Media integration setup guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Media-Setup)
     - Used to display the details of the song you are listening to in text
 
-![image](https://user-images.githubusercontent.com/101527472/189490765-b0ed4d51-ebb9-4368-8083-cb1fadf224ad.png)
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/101527472/189490765-b0ed4d51-ebb9-4368-8083-cb1fadf224ad.png">
+</p>
+
 
 # OBS Text for Streaming and Recording Videos
 - Go to OBS, create a text source then tick "Read from file" then select "TextOut/OBSText.txt" located in the TTS Voice Wizard download folder.
     - Note that this feature will not work if you disable outputting transcript to log
 
-![image](https://user-images.githubusercontent.com/101527472/213609633-90624707-c358-43a5-8169-08783c7f5fb2.png)
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/101527472/213609633-90624707-c358-43a5-8169-08783c7f5fb2.png">
+</p>
+
 
 
 
