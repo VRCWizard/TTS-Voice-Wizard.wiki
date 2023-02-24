@@ -15,7 +15,7 @@ This feature does not allow you to show your local time, GPU, CPU, RAM or... loc
 {durationMinutes} 
 {progressHours}   
 {durationHours}   
-{counter#} (# can be a number 1-4 and corresponds to that counter in the VRChat Listener tab)
+{counter#} (# can be a number 1-6 and corresponds to that counter in the VRChat Listener tab)
 ```
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
 ```
