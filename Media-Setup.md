@@ -35,6 +35,7 @@ Vibing to {title} by {artist} on Spotify | Controllers: {averageControllerBatter
 Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup) for text output options and troubleshooting suggestions.
 
 # Spotify API Mode Setup
+- This method takes  bit longer to setup. You don't have to set up both methods. Windows Media Mode can be used with Spotify too.
 -  Go to the Spotify developer dashboard https://developer.spotify.com/dashboard/
 -  Create a new app
 ![image](https://user-images.githubusercontent.com/101527472/189543060-73dce2e7-0539-46d9-8d29-8d95fc582b09.png)
