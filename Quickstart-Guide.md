@@ -72,7 +72,7 @@ This video is the quick start guide in video format.
 | [Azure](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service) | Great recognition quality without needing to sacrifice computational resources. Built in Translations | **5 speech recognition hours + 5 speech translation hours**. This is actually much more than it seems when not using continuous recognition. (yes you can for example translate from English to English after your recognition hours run out for 10 total hours.) |
 | [Vosk](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Vosk) | Ok recognition quality at the cost of computational resources (CPU and RAM). Can have **higher recognition quality than Web Captioner** depending on model used. | Unlimited  |
 | [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) | Ok recognition quality using "Web Speech API" through Web Captioner. Only available on Google Chrome. Multi-Language support. | Unlimited  |
-| [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper) | AMAZING recognition quality at the cost of computational resources (GPU and RAM). Can have **higher recognition accuracy than Azure** depending on model used. | Unlimited |
+| [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper) | AMAZING recognition quality at the cost of computational resources (GPU and RAM). Can have **higher recognition accuracy than Azure** depending on model used. (Experimental implementation)  | Unlimited |
 
 
 ## 🔊 TTS Methods
