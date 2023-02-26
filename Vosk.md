@@ -12,4 +12,4 @@
 ![image](https://user-images.githubusercontent.com/101527472/210264680-49285000-214a-4f61-b532-463c73e30f62.png)
     -  known bugs: 
         - If you try using Vosk without having a model in the folder the program will crash, caused by System.AccessViolationException: 'Attempted to read or write protected memory. This is often an indication that other memory is corrupt.'
-        - Crashing as also be noticed when stopping listening when using vosk
+        - Crashing may also be noticed when stopping listening when using vosk
