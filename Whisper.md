@@ -1,6 +1,7 @@
 
 Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrapper for [whisper.cpp](https://github.com/ggerganov/whisper.cpp) <br />
-Uses your GPU. <br />
+
+**Uses your GPU.** <br />
 | Recommended Model Download  | Size | Memory |
 | ------------- | ------------- | ------------- |
 | [ggml-medium.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-medium.bin)  | 1.5 GB | ~2.6 GB |
