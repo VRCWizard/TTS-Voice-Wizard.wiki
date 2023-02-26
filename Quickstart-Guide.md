@@ -90,8 +90,8 @@ This video is the quick start guide in video format.
 | System Speech  | This is the default. It used voices from the voice packages you have installed on your windows system.  | Unlimited |
 | [Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service)  | Realistic TTS Voices accessible via API  | 500k characters for free a month **FOREVER** |
 | [Amazon Polly](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Amazon-Polly)  | Realistic TTS Voices accessible via API. These voices are iconically used by many TTS VTubers | 5mill characters (1mill for neural voices) for free each month for the **first 12 months** |
-| TikTok  | Voices accessible for free via the TikTok API (made possible by Weilbyte's Tiktok TTS endpoint). Best option if you are looking for high fidelity TTS voices to use without limits  |  Unlimited  |
-| FonixTalk  | Moonbase Alpha style voices only available with x86 version  | Unlimited |
+| TikTok  | Voices accessible for free via the TikTok API (made possible by [Weilbyte's Tiktok TTS](https://weilbyte.github.io/tiktok-tts/) endpoint). Best option if you are looking for high fidelity TTS voices to use without limits  |  Unlimited  |
+| FonixTalk  | Moonbase Alpha style voices only available with x86 version (made possible by [whatsecretproject/SharpTalk](https://github.com/whatsecretproject/SharpTalk) a C# wrapper for FonixTalk the successor to DecTalk) | Unlimited |
 | [Glados](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS)  | Glados Voice (requires using Terminal commands to setup) |  Unlimited |
 | [Eleven Labs](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)  | Realistic TTS Voices accessible via API. You can also use any voices you clone in TTS Voice Wizard. (expensive pricing and privacy issues)  |   10k for free a month :( |
 
