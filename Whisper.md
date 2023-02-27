@@ -1,6 +1,9 @@
 
 Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrapper for [whisper.cpp](https://github.com/ggerganov/whisper.cpp) <br />
 
+- STT method "Whisper"
+    - Download models below or from the official [whisper.cpp model list](https://huggingface.co/datasets/ggerganov/whisper.cpp)
+
 **Uses your GPU.** <br />
 | Recommended Model Download  | Size | Memory |
 | ------------- | ------------- | ------------- |
@@ -15,4 +18,3 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 
 known bug: I have noticed weird repeating issue which occurs seemingly at random. Sometime it repeats the first phrase you spoke multiple times. Stopping and restarting whisper will fix this (may have to do it multiple times)
 
-* More information and other available models [here](https://huggingface.co/datasets/ggerganov/whisper.cpp)
