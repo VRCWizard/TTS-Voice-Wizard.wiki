@@ -35,11 +35,16 @@ This video is the quick start guide in video format.
 <img src="https://user-images.githubusercontent.com/101527472/161798516-682fba28-e549-40fe-83c3-2f1e0c18fd2f.png" width="500" height="200" /> <br />
 </p>
 
-5. Download and run both the x64 and x86 versions for windows desktop apps.<br />
-    - You actually only need the version (x64 or x86) for which ever version of the app you downloaded but downloading both is recommended incase you wish to use a different version in the future.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/101527472/222062508-987f5a54-685a-4d0c-b2be-395971d3bdd5.png" width="500" height="250" /> <br />
+</p>
+
+5. It may ask you to install the missing framework for Microsoft.AspNetCore.App upon running the .exe file again
+    - If the popup does not appear and the application does not start use this [Microsoft.AspNetCore.App Download Link](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.14-windows-x64-installer?cid=getdotnetcore)
+
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/101527472/197399995-b96f4605-09c2-4ed4-b94f-8d395f0b0aff.png" width="800" height="400" /> <br />
+<img src="https://user-images.githubusercontent.com/101527472/222064815-4d65cc01-9226-47d2-b7ab-38cf19296320.png" width="500" height="250" /> <br />
 </p>
 
 
