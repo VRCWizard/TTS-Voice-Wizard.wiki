@@ -27,17 +27,15 @@ This video is the quick start guide in video format.
 
 
 4. It may ask you to install the missing framework for .Net upon running the .exe file
-    - If the popup does not appear and the application does not start use this [.Net Runtime Referral Link](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral)
-
-
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/101527472/161798516-682fba28-e549-40fe-83c3-2f1e0c18fd2f.png" width="500" height="200" /> <br />
-</p>
+    - If the popup does not appear and the application does not start use this [.Net Runtime Referral Link](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral) and it is very important that you download the **x64 version FOR DESKTOP** APPS 
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/101527472/222062508-987f5a54-685a-4d0c-b2be-395971d3bdd5.png" width="500" height="250" /> <br />
 </p>
+
+
+
+
 
 5. It may ask you to install the missing framework for Microsoft.AspNetCore.App upon running the .exe file again
     - If the popup does not appear and the application does not start use this [Microsoft.AspNetCore.App Download Link](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.14-windows-x64-installer?cid=getdotnetcore)
