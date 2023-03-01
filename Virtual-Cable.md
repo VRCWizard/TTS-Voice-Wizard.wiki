@@ -6,7 +6,8 @@
 
 - To be able to hear the TTS while outputting it through the microphone checkmark "listen to this device" for the virtual cable.
 Control Panel > Sound > Recording > Select the Virtual Cable Output > Properties > Listen
-(known issue, on computer restart **listen to this device** may not work. To fix this uncheck/apply and then recheck/apply changes.)
+    - Known Bug: On computer restart **listen to this device** may not work. To fix this uncheck/apply and then recheck/apply changes.
+    - Known Bug: On computer restart virtual cable input can become muted... check this in computer > sound > recording or playback > properties for the cable > levels
 ![Screenshot 2022-03-15 192241](https://user-images.githubusercontent.com/101527472/158493212-8b1db84b-bf10-45ae-bca4-71c858113bb9.jpg)
 
 
