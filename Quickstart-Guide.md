@@ -44,6 +44,7 @@ This video is the quick start guide in video format.
 
 
 
+
 # Speech to Text and TTS
 - Convert Speech to Text to send through OSC (to VRChat or anywhere else)
 - Text to Speech
