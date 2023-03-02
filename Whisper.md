@@ -2,7 +2,7 @@
 Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrapper for [whisper.cpp](https://github.com/ggerganov/whisper.cpp) <br />
 
 - STT method "Whisper"
-    - Download models below or from the official [whisper.cpp model list](https://huggingface.co/datasets/ggerganov/whisper.cpp)
+    - To get started using Whisper Download one of the models below or from the official [whisper.cpp model list](https://huggingface.co/datasets/ggerganov/whisper.cpp)
 
 **Uses your GPU.** <br />
 | Recommended Model Download  | Size | Memory |
@@ -12,9 +12,12 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 | [ggml-base.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-base.bin)| 142 MB  | ~500 MB |
 | [ggml-tiny.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin) | 75 MB | ~390 MB |
 
-Add the model to Speech Provider > Local > Whisper.cpp Model (BIN file)
+- Add the model to Speech Provider > Local > Whisper.cpp Model (BIN file)
 ![image](https://user-images.githubusercontent.com/101527472/219901449-2b699b2c-535e-4da6-a01f-a2f045a34933.png)
 
+- Noises that the Whisper AI recognizes are filtered out by default. It can recognize music, keyboard and mouse clicks etc.
 
-known bug: I have noticed weird repeating issue which occurs seemingly at random. Sometime it repeats the first phrase you spoke multiple times. Stopping and restarting whisper will fix this (may have to do it multiple times)
+- WHISPER IMPLEMENTATION IS EXPERMINTAL THERE ARE BUGS
+    - known bug: Sometime it repeats the first phrase you spoke multiple times. Stopping and restarting whisper will fix this (may have to do it multiple times)
+   
 
