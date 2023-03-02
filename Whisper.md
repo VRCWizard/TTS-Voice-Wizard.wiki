@@ -3,8 +3,9 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 
 - STT method "Whisper"
     - To get started using Whisper Download one of the models below or from the official [whisper.cpp model list](https://huggingface.co/datasets/ggerganov/whisper.cpp)
+         - Keep in mind that this implementation of Whisper uses your GPU.
+         - The medium model may cause stuttering in a GPU intensive game like VRChat while in VR.
 
-**Uses your GPU.** <br />
 | Recommended Model Download  | Size | Memory |
 | ------------- | ------------- | ------------- |
 | [ggml-medium.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-medium.bin)  | 1.5 GB | ~2.6 GB |
