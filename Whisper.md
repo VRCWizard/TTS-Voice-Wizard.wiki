@@ -12,7 +12,7 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 | [ggml-base.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-base.bin)| 142 MB  | ~500 MB |
 | [ggml-tiny.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin) | 75 MB | ~390 MB |
 
-
+Add the model to Speech Provider > Local > Whisper.cpp Model (BIN file)
 ![image](https://user-images.githubusercontent.com/101527472/219901449-2b699b2c-535e-4da6-a01f-a2f045a34933.png)
 
 
