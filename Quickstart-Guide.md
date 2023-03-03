@@ -9,12 +9,11 @@ This video is the quick start guide in video format.
 
 
 1. Download the latest version from [releases](https://github.com/VRCWizard/TTS-Voice-Wizard/releases) 
-    - it will be named something like TTSVoiceWizard-vX.X.X.zip (not the source code)
+    - it will be named something like TTSVoiceWizard-v#.#.#-x64.zip (not the source code)
     - It is recommend to download the latest release, not pre-release
-    - You can download the x64 or x86 version, the difference is that only the x86 version has access to FonixTalk (Moonbase Alpha) voices although some recognition methods (Vosk) may not work on the x86 version.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/101527472/221013595-ba45efa5-48f7-48ed-85f0-06a06ce4f302.png" /> 
+<img src="https://user-images.githubusercontent.com/101527472/222817253-229d06e1-4828-4670-8bdd-e9c0e082eb74.png" /> 
 </p>
 
 2. Unzip/extract the files
