@@ -90,7 +90,7 @@ This video is the quick start guide in video format.
 
 | Text-to-Speech Method  | Description | Free Character Pricing |
 | ------------- | ------------- | ------------- |
-| System Speech  | This is the default. It used voices from the voice packages you have installed on your windows system.  | Unlimited |
+| System Speech  | This is the default. It used voices from the voice packages you have installed on your windows system. Any SAPI5 voices you install on your system should work. For example here is a repo to get great quality Anime Voices for SAPI5: https://github.com/shigobu/SAPIForVOICEVOX  | Unlimited |
 | [Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service)  | Realistic TTS Voices accessible via API  | 500k characters for free a month **FOREVER** |
 | [Amazon Polly](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Amazon-Polly)  | Realistic TTS Voices accessible via API. These voices are iconically used by many TTS VTubers | 5mill characters (1mill for neural voices) for free each month for the **first 12 months** |
 | TikTok  | Voices accessible for free via the TikTok API (made possible by [Weilbyte's Tiktok TTS](https://weilbyte.github.io/tiktok-tts/) endpoint). Best option if you are looking for high fidelity TTS voices to use without limits  |  Unlimited  |
