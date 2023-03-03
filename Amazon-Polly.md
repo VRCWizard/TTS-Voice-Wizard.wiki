@@ -1,6 +1,9 @@
 - Amazon Polly Voices (enjoy your iconic vtuber voices like "ivy" and "justin")
     - Note: Unlike azure, amazon polly is not always free, upon using an amazon polly free account for the first time you get free usage each month for 12 months after that you can no longer use it for free.
-    - Amazon Polly main page: https://aws.amazon.com/polly/
-    - How to get Key and Secret Key: https://youtu.be/VtuXrzfGLKQ?t=60
-    - Regions: https://docs.aws.amazon.com/general/latest/gr/rande.html
-    - pricing info: https://aws.amazon.com/polly/pricing/
+    -  pricing info: https://aws.amazon.com/polly/pricing/
+- Make a [Free AWS Account for Amazon Polly](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwjFh_Te4MD9AhVuF9QBHVlkBJIYABAAGgJvYQ&ohost=www.google.com&cid=CAESbeD2c52iqlwvP7MMW0AiP7kjaexC8GD9mV9B1z601t4PLmrBwEX4FYI9hAYnmTiUWCYncnF2f4S-RZdmyqOtsjbbUzeFyLRSaj485A1P1V8TdeaZpNGIx8mgvT5rXN2K7e-cjU8ECGibNB0fUKU&sig=AOD64_0DEZBTZNvI5IP7dtjxfcUcv9bc5Q&q&adurl&ved=2ahUKEwjEtuze4MD9AhUBl2oFHSnrAC4Q0Qx6BAgJEAE)
+- Watch this video on how to [Create a Key and Secret Key](https://youtu.be/VtuXrzfGLKQ?t=60)
+- [Select A Region](https://docs.aws.amazon.com/general/latest/gr/rande.html)
+
+
+ pricing info: https://aws.amazon.com/polly/pricing/
