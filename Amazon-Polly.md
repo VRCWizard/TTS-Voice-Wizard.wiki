@@ -6,6 +6,7 @@
 - Make a [Free AWS Account for Amazon Polly](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwjFh_Te4MD9AhVuF9QBHVlkBJIYABAAGgJvYQ&ohost=www.google.com&cid=CAESbeD2c52iqlwvP7MMW0AiP7kjaexC8GD9mV9B1z601t4PLmrBwEX4FYI9hAYnmTiUWCYncnF2f4S-RZdmyqOtsjbbUzeFyLRSaj485A1P1V8TdeaZpNGIx8mgvT5rXN2K7e-cjU8ECGibNB0fUKU&sig=AOD64_0DEZBTZNvI5IP7dtjxfcUcv9bc5Q&q&adurl&ved=2ahUKEwjEtuze4MD9AhUBl2oFHSnrAC4Q0Qx6BAgJEAE)
 - Watch this video on how to [Create a Key and Secret Key](https://youtu.be/VtuXrzfGLKQ?t=60)
 - [Select A Region](https://docs.aws.amazon.com/general/latest/gr/rande.html)
+  - you should use the region code for the closest region too you.
 - Navigate to **Speech Provider > Amazon Polly** and input your aquired key, secret key and region.
 
 ![image](https://user-images.githubusercontent.com/101527472/222838315-dab07a24-bc95-47c8-8f60-b8a8c3a4f08f.png)
