@@ -3,11 +3,14 @@
 
 - Download a virtual audio cable, you can find one here (needed to play audio through microphone) https://vb-audio.com/Cable/
 
+- Make sure that your default devices for your computer did not switch to the virtual cable.
+
 
 - To be able to hear the TTS while outputting it through the microphone checkmark "listen to this device" for the virtual cable.
 Control Panel > Sound > Recording > Select the Virtual Cable Output > Properties > Listen
     - Known Bug: On computer restart **listen to this device** may not work. To fix this uncheck/apply and then recheck/apply changes.
     - Known Bug: On computer restart virtual cable input can become muted... check this in computer > sound > recording or playback > properties for the cable > levels
+
 ![Screenshot 2022-03-15 192241](https://user-images.githubusercontent.com/101527472/158493212-8b1db84b-bf10-45ae-bca4-71c858113bb9.jpg)
 
 
@@ -16,10 +19,12 @@ Control Panel > Sound > Recording > Select the Virtual Cable Output > Properties
 - Your microphone/input device for TTSVoiceWizard should be to the virtual cable!
 - In the application you want the audio to play in, like VRChat or Discord you will set your microphone to the virtual cable!
 
-- Example photo with TTS Voice Wizard and Discord
+- In the game or app you wish to play audio in your microphone should be left unmuted (since it plays audio through your microphone...)
+
+    - Example photo with TTS Voice Wizard and Discord
 ![image](https://user-images.githubusercontent.com/101527472/211221581-7051baf6-297a-42cc-ad83-7513e5a0c4b8.png)
 
-- Example photo with TTS Voice Wizard and VRChat
+    - Example photo with TTS Voice Wizard and VRChat
 ![image](https://user-images.githubusercontent.com/101527472/211913998-2dba34f6-c1a2-4d5a-a992-cde38e002147.png)
 
 ### Alternative Virtual Cable
