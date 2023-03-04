@@ -1,7 +1,11 @@
 
 
 1. When clicking the TTS button with **Moonbase** selected as the Text to Speech Mode it may ask you to install the missing framework for Microsoft.AspNetCore.App upon running the .exe file again
-    - If the popup does not appear and the application does not start use this [Microsoft.AspNetCore.App Download Link](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.14-windows-x64-installer?cid=getdotnetcore)
+    - If the popup does not appear and the moonbase alpha voice console does not appear use this [Microsoft.AspNetCore.App Download Link](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.14-windows-x64-installer?cid=getdotnetcore)
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/101527472/222917148-7fa5e9ff-cf36-44fa-b6fb-a779f5e14310.png" /> <br />
+</p>
 
 
 <p align="center">
