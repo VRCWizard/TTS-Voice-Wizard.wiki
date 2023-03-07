@@ -14,8 +14,6 @@ DeepL Translation API is a method to translate text in TTS Voice Wizard. Azure T
 
 - Paste your key into TTS Voice Wizard </br>
 
-![image](https://user-images.githubusercontent.com/101527472/210284968-63166883-2367-460d-9440-b4f310c5739d.png)
-
-![image](https://user-images.githubusercontent.com/101527472/210284992-34655edf-4e1e-42ac-9bf8-ffe3d2b51551.png)
+![image](https://user-images.githubusercontent.com/101527472/223287081-9194971d-e799-4050-aa3e-013b0d108b6b.png)
 
 
