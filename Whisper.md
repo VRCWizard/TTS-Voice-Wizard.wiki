@@ -1,10 +1,10 @@
 
 Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrapper for [whisper.cpp](https://github.com/ggerganov/whisper.cpp) <br />
 
-- STT method "Whisper"
-    - To get started using Whisper Download one of the models below or from the official [whisper.cpp model list](https://huggingface.co/datasets/ggerganov/whisper.cpp)
-         - Keep in mind that this implementation of Whisper uses your GPU.
-         - The medium model may cause stuttering in a GPU intensive game like VRChat while in VR.
+#### STT method "Whisper"
+1. To get started using Whisper Download one of the models below or from the official [whisper.cpp model list](https://huggingface.co/datasets/ggerganov/whisper.cpp)
+     - Keep in mind that this implementation of Whisper uses your GPU.
+     - The medium model may cause stuttering in a GPU intensive game like VRChat while in VR.
 
 | Recommended Model Download  | Size | Memory |
 | ------------- | ------------- | ------------- |
@@ -13,9 +13,10 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 | [ggml-base.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-base.bin)| 142 MB  | ~500 MB |
 | [ggml-tiny.bin](https://huggingface.co/datasets/ggerganov/whisper.cpp/blob/main/ggml-tiny.bin) | 75 MB | ~390 MB |
 
-- Add the model to Speech Provider > Local > Whisper.cpp Model (BIN file)
+2. Add the model to Speech Provider > Local > Whisper.cpp Model (BIN file)
 ![image](https://user-images.githubusercontent.com/101527472/219901449-2b699b2c-535e-4da6-a01f-a2f045a34933.png)
 
+#### Notes
 - Noises that the Whisper AI recognizes are filtered out by default. It can recognize music, keyboard and mouse clicks etc.
 
 - WHISPER IMPLEMENTATION IS EXPERMINTAL THERE ARE BUGS
