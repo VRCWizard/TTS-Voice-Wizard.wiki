@@ -11,7 +11,7 @@ This feature does not allow you to show your local time, GPU, CPU, RAM or... loc
 {artist}
 {source}
 {pause}
-{progressMinutes} 
+{progressMinutes}     (progress and duration may only work with the Spotify Desktop App for windows media mode)
 {durationMinutes} 
 {progressHours}   
 {durationHours}   
@@ -66,6 +66,7 @@ Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/T
 {durationHours}
 {pause}
 {spotifyVolume}
+{counter#} (# can be a number 1-6 and corresponds to that counter in the VRChat Listener tab)
 ```
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
 ```
