@@ -9,8 +9,8 @@
 
 
 2. To use the Moonbase (FonixTalk) voices in this version you may have to download:
-Run console apps - Download x86
-Run server apps - Download Hosting Bundle
+   1. Run console apps - Download x86
+   1. Run server apps - Download Hosting Bundle
 
 
 https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral
