@@ -3,7 +3,7 @@
 
 - Download a virtual audio cable, you can find one here (needed to play audio through microphone) https://vb-audio.com/Cable/
 
-- Make sure that your default devices for your computer did not switch to the virtual cable.
+- **Make sure that your default devices for recording and playback (in control panel> sound) for your computer did not switch to the virtual cable. Or your desktop audio will play through the cable**
 
 
 - To be able to hear the TTS while outputting it through the microphone checkmark "listen to this device" for the virtual cable.
