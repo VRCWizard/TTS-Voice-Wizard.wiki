@@ -66,6 +66,7 @@ Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/T
 {durationHours}
 {pause}
 {spotifyVolume}
+{album}
 {counter#} (# can be a number 1-6 and corresponds to that counter in the VRChat Listener tab)
 ```
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
