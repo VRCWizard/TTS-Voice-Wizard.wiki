@@ -6,13 +6,13 @@ This video just runs through the instructions on this page.
 # How to get your Microsoft Azure Key and Region
 1. For Speech Recognition and TTS to work you must have an Azure Subscription Key. <br />
 - Option 1: [Free Azure Account](https://azure.microsoft.com/en-us/free/)<br /> 
-    - completely free for the first month. After first month you will be asked to upgrade your account to "pay as you go" but still have access to free monthly limits
+    - Completely free for the first month. After first month you will be asked to upgrade your account to "pay as you go" but still have access to free monthly limits
 
 ![image](https://user-images.githubusercontent.com/101527472/226205975-0f43ff0b-b56e-4ad7-a419-0439c4d8e554.png)
 
 
 
-- Option 2: [Free Azure Account for students (no credit card required)](https://azure.microsoft.com/en-us/free/students/) 
+ - Option 2: [Free Azure Account for students (no credit card required)](https://azure.microsoft.com/en-us/free/students/) 
     - Completely free, have to renew every year
  
 ![image](https://user-images.githubusercontent.com/101527472/226205997-72b07053-8e46-4a6d-9548-d3906babaf7e.png)
