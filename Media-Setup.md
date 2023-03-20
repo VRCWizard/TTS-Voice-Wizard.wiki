@@ -1,4 +1,5 @@
-This feature does not allow you to show your local time, GPU, CPU, RAM or... local temp. Reason being that I believe these outputs have no inherent value to would be onlookers examining your chatbot.
+This feature does not allow you to show your local time, GPU, CPU, RAM or... local temp. Reason being that I believe these outputs have no inherent value to would be onlookers examining your chatbot. However it does allow you to show interactive outputs like current song info, heartrate data, and contact receiver counters.
+
 # Windows Media Mode Setup
 1. Using the new windows media setup is as easy as flipping a switch. Navigate to **Addons > Media Integration** and simply **Enable Windows Media Mode**.
 2. If you have another media source such as a browser, check mark it in the **Approved Media Source List**.
