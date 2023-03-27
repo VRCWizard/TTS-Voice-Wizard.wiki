@@ -30,6 +30,9 @@ Customization
 {leftControllerBattery}
 {rightControllerBattery}
 {averageControllerBattery}
+{bpmStats} (shows if your heartrate is going up or down)
+{cCharge} (shows if your controllers are charging)
+{tCharge} (shows if your trackers are charging)
 ```
 Example Customized Media Output Text
 ```
@@ -77,6 +80,9 @@ Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/T
 {leftControllerBattery}
 {rightControllerBattery}
 {averageControllerBattery}
+{bpmStats} (shows if your heartrate is going up or down)
+{cCharge} (shows if your controllers are charging)
+{tCharge} (shows if your trackers are charging)
 ```
 Example Customized Media Output Text
 ```
