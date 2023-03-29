@@ -36,6 +36,7 @@
 | App  | Info| 
 | ------------- | ------------- |
 [Quest2-TTSVoiceWizard](https://github.com/VRCWizard/Quest2-TTSVoiceWizard) | Quest2-TTSVoiceWizard is a modified version of [Sergey004/Quest2-VRC](https://github.com/Sergey004/Quest2-VRC) |
+[quest2-battery-to-vrchat-osc](https://github.com/NekoSuneVR/quest2-battery-to-vrchat-osc) | JavaScript implementation created by NekoSuneVR |
 
 
 ```
