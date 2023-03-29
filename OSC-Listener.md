@@ -1,12 +1,24 @@
-# How to connect XSOverlay battery life OSC data 
+## How to connect XSOverlay battery life OSC data (DOES NOT SUPPORT QUEST BATTERY LIFE)
  -  Option to show battery life of Controllers (not for quest controllers) and tracker battery life. 
       -  MUST HAVE XSOVERLAY to use https://store.steampowered.com/app/1173510/XSOverlay/
       -  Battery Updates appear in the log and can be shown with the Spotify Song Output Text feature
-      -  Spotify Output Text Variables
-          -   {averageTrackerBattery}
-          -   {leftControllerBattery}
-          -   {rightControllerBattery}
-          -   {averageControllerBattery}
+      -  Media Integration Text Variables
+
+ ```
+{averageTrackerBattery}  // OSC address: /avatar/parameters/averageTrackerBattery
+{leftControllerBattery}  // OSC address: /avatar/parameters/leftControllerBattery
+{rightControllerBattery}  // OSC address: /avatar/parameters/rightControllerBattery
+{averageControllerBattery}  // OSC address: /avatar/parameters/averageControllerBattery
+
+{TCharge} //  lightning bolt emoji if tracker is charging
+{RCharge}  //  lightning bolt emoji if tracker charging
+{LCharge}  // lightning bolt emoji if left controller charging 
+{AVGCharge}  // lightning bolt emoji if either controller avg charging 
+
+```
+
+
+
   - Change the port that XSOverlay sends to from VRChat (9000) to TTS Voice Wizard (4026) 
       - If you don't know what you are doing please don't change TTS Voice Wizard's port from 4026
       - Most people INCORRECTLY change TTS Voice Wizard's OSC Listener Receive port to 9000, which is what you should not do!
@@ -18,8 +30,23 @@
 ![image](https://user-images.githubusercontent.com/101527472/193479900-c21c0ad3-0ce9-4754-a1ce-d25fa139a2b9.png)
 -  That's it, now when you have XSOverlay open it will send OSC messages to TTS Voice Wizard. To have the messages appear in-game this feature must be used in conjunction with the Spotify Integration feature.
 
+## How to connect Quest Battery Life Data
+- Download an app to allow you to send Quest Battery Life Over OSC. Recommended Apps:
 
-## Battery Life Example Images
+| App  | Info| 
+| ------------- | ------------- |
+[Quest2-TTSVoiceWizard](https://github.com/VRCWizard/Quest2-TTSVoiceWizard) | Quest2-TTSVoiceWizard is a modified version of [Sergey004/Quest2-VRC](https://github.com/Sergey004/Quest2-VRC) |
+
+
+```
+{HMDBattery} //Send to TTS Voice Wizard as a float from address: /avatar/parameters/HMDBat
+{leftControllerBattery} //Send to TTS Voice Wizard as a float from address: /avatar/parameters/leftControllerBattery
+{rightControllerBattery} //Send to TTS Voice Wizard as a float from address: /avatar/parameters/rightControllerBattery
+{averageControllerBattery} //Send to TTS Voice Wizard as a float from address: /avatar/parameters/averageControllerBattery
+```
+
+
+#### Battery Life Example Images
 ![image](https://user-images.githubusercontent.com/101527472/193480329-0fa27ce3-56de-4d42-aedd-6c4e33affada.png)
 Quest controller battery life is not supported with XSOverlay as shown in this image using a Quest 2
 
@@ -29,7 +56,7 @@ Quest controller battery life is not supported with XSOverlay as shown in this i
 ![VRChat_2022-10-02_18-12-00 442_1920x1080](https://user-images.githubusercontent.com/101527472/193480633-65cca716-227b-4248-b7b6-1bfce1ab8755.png)
 
 
-# How to connect HRtoVRChat_OSC heartrate OSC data 
+## How to connect HRtoVRChat_OSC heartrate OSC data 
 - https://github.com/200Tigersbloxed/HRtoVRChat_OSC
     - only thing you would change in the setup process is for port in HRtoVRChat_OSC it should be changed to TTS Voice Wizard (4026 or what ever you changed to receive port to) </br>
 
@@ -41,3 +68,11 @@ Quest controller battery life is not supported with XSOverlay as shown in this i
 
 - Once you have OSC Listener enabled and your Heartrate app running and sending to TTS Voice Wizard you can either use the default output by turning on **Output Heartrate** or set up the media integration tab like so
 ![image](https://user-images.githubusercontent.com/101527472/213950293-cf5616a9-f958-4c5b-a1e9-228de7a994c3.png)
+
+
+## OSC to Text to Speech
+- Have a program send an osc message to ```/TTSVoiceWizard/TextToSpeech``` on the specified Receive Port with the OSC Listener Enabled.
+- The string will use what ever settings are selected in the Text to Speech tab when received.
+
+![image](https://user-images.githubusercontent.com/101527472/228613630-73dc0bad-7c0c-4831-8ea4-92389b8a9f26.png)
+
