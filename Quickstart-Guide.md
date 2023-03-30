@@ -26,24 +26,13 @@ This video is the quick start guide in video format.
 
 
 4. It may ask you to install the missing framework for .Net upon running the .exe file
-    - If the popup does not appear and the application does not start use this [.Net Runtime Referral Link](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral) and it is very important that you download the **x64 version FOR DESKTOP** APPS 
+    - If the popup does not appear and the application does not start use this [runtime-desktop-6.0.15-windows-x64-installer](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.15-windows-x64-installer)
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/101527472/222062508-987f5a54-685a-4d0c-b2be-395971d3bdd5.png" width="500" height="250" /> <br />
 </p>
 
-
-
-
-
-5. It may ask you to install the missing framework for Microsoft.AspNetCore.App upon running the .exe file again
-    - If the popup does not appear and the application does not start use this [Microsoft.AspNetCore.App Download Link](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.14-windows-x64-installer?cid=getdotnetcore)
-    - If this popup continues appearing even after downloading and installing AspNetCore then you may have to download the [Moonbase voice dependencies](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Moonbase-TTS). In most cases this shouldn't be required to start the program.
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/101527472/222064815-4d65cc01-9226-47d2-b7ab-38cf19296320.png" width="500" height="250" /> <br />
-</p>
-
+(as of update 1.0.8.9 aspnetcore-runtime is no longer a dependency for the main app)
 
 
 
