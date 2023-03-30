@@ -26,7 +26,7 @@ This video is the quick start guide in video format.
 
 
 4. It may ask you to install the missing framework for .Net upon running the .exe file
-    - If the popup does not appear and the application does not start use this [runtime-desktop-6.0.15-windows-x64-installer](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.15-windows-x64-installer)
+    - If the popup does not appear and the application does not start use this [runtime-desktop-6.0.15-windows-x64-installer](https://download.visualstudio.microsoft.com/download/pr/513d13b7-b456-45af-828b-b7b7981ff462/edf44a743b78f8b54a2cec97ce888346/windowsdesktop-runtime-6.0.15-win-x64.exe)
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/101527472/222062508-987f5a54-685a-4d0c-b2be-395971d3bdd5.png" width="500" height="250" /> <br />
