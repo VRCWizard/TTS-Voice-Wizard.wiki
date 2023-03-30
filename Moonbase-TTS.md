@@ -9,10 +9,8 @@
 
 
 2. To use the Moonbase (FonixTalk) voices in this version you may have to download:
-   1. Run server apps - Download Hosting Bundle
-   1. Run console apps - Download x86 
+   1. Install the [.Net Hosting Bundle 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.15-windows-hosting-bundle-installer) for Windows apps.
 
 
-https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral
+You can manually install The hosting bundle [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0/runtime?utm_source=getdotnetcore&utm_medium=referral). It automatically installs NetCore(x64/x86) and AspNetCore(x64/x86) and for .Net 6.0 apps.
 
-![image](https://user-images.githubusercontent.com/101527472/222063021-70e5b284-7d2a-4848-a1b5-02d96d376544.png)
