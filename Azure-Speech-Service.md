@@ -61,5 +61,12 @@ VRChat, Sippbox, Poiyomi, Pogchamp, Suss E Baka
 ```
 - Continuous Recognition (Azure) allows a user to continuously speak and have their words transcribed without constantly pressing the speech to text button
     - WARNING: You will quickly use up your free azure limit with this feature enabled.
+## Additional Notes
+- Some voices are preview voices only requiring you to select East US, West Europe, or Southeast Asia when creating the speech service.
+    - View all Azure voices here: https://learn.microsoft.com/en-us/azure/cognitive-services/speech-service/language-support?tabs=tts
+    - Let me know if there is a voice on here that isn't in the program that you would like added
+
+![image](https://user-images.githubusercontent.com/101527472/229010930-7406177b-393f-469c-81a0-e53d3f60b025.png)
+
 
 
