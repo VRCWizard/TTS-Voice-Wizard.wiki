@@ -19,7 +19,4 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 #### Notes
 - Noises that the Whisper AI recognizes are filtered out by default. It can recognize music, keyboard and mouse clicks etc.
 
-- WHISPER IMPLEMENTATION IS EXPERMINTAL THERE ARE BUGS
-    - known bug: Sometime it repeats the first phrase you spoke multiple times. Stopping and restarting whisper will fix this (may have to do it multiple times). Solution 2 (this solution seems to work more constantly) You can wait for whisper to recognize [blank_audio] or [silence] before speaking which will be automatically filtered out.
-   
 
