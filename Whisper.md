@@ -18,5 +18,6 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 
 #### Notes
 - Noises that the Whisper AI recognizes are filtered out by default. It can recognize music, keyboard and mouse clicks etc.
+- If you notice that after talking for too long that you end up outputting 2 TTS messages at the same time increase the Max Duration Setting under where you select your model. The default for TTS Voice Wizard is 8.0 or 8 seconds (the message is cut off after 8 seconds).
 
 
