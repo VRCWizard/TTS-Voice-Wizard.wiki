@@ -1,3 +1,34 @@
 This feature specifically listens receives data from VRChat for certain features. Only one OSC program can listen to VRChat on port 9001. You can have an AFK message that displays when ever you go AFK in VRChat. Counters are meant to be used with [VRChat Contact Receivers](https://youtu.be/LOZu6e8ozns). Although they can be used to count when any bool is enabled. 
 
 ![image](https://user-images.githubusercontent.com/101527472/226207333-1eb0f1d9-707f-4a61-8952-93b389bc9a3f.png)
+
+
+## Adding and using Counters
+![image](https://user-images.githubusercontent.com/101527472/229305262-290ea0c0-6497-4759-8351-79db05d34682.png)
+
+0. Enable OSC in VRChat
+
+1. In your hierarchy Create right click and select **Create Empty**
+
+2. For that empty Object Select **Add Component** and select VRC Contact Receiver
+
+3. Next you decided what the contect will be for, in these case we are making a "boop" contact receiver for when someone touches your nose with a finger contact
+
+4. Name the parameter appropriately if you do this for multiple avatars you will want to use the same Parameter name in this case it will be "Boop"(case-sensitive)
+
+5. The contact reciever will do nothing if we do not specify **Collision Tags**. In this case we want it to activate when touched by a **Finger** contact. So we would click **Add** and select **finger**
+
+6. In TTS Voice Wizard need to add the parameter. Since we named it "Boop" we wil name the Counter Avatar Parameter in TTS Voice Wizard ```/avatar/parameters/Boop```. The Message box can be anything but here is a good example ``` 🫵 Boops: {counter}``` where {counter} is the actual number that is incremented.
+
+7. If you have just added a counter to an existing avatar VRChat will not understand that in terms of OSC. You can attemp using the radial menu and nagivateing to OSC > Reset OSC Config... althouugh the most sure way to actually reset the OSC config is by deleting the OSC folder as detailed in [OSC Troubleshooting Step 4](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Troubleshooting)
+
+8. Now you can activate the VRChat Listener, you can enable Activate VRChat Listener on Start to enable the feature automatically each time. (You still have to click the big "*Activate VRChat Listener button** the first time).
+
+## Using AFK Message
+1. Activate the VRChat Listener, you can enable Activate VRChat Listener on Start to enable the feature automatically each time. (You still have to click the big "*Activate VRChat Listener button** the first time). 
+2. Enable AFK Message
+3. Write a funny message
+4. go afk :p
+
+##### Disclaimer: ONLY 1 OSC APP CAN LISTEN TO VRCHAT ON PORT 9001. IF YOU HAVE ANOTHER OSC APP OPEN THAT ALSO RECEIVES ON PORT 9001 ONLY APP WITH THE LISTENER FOR 9001 THAT WAS ACTIVATED FIRST WILL WORK
+
