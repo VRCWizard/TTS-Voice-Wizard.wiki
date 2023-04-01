@@ -8,7 +8,7 @@ This feature specifically listens receives data from VRChat for certain features
 
 0. Enable OSC in VRChat
 
-1. In your hierarchy Create right click and select **Create Empty**
+1. In your hierarchy right click and select **Create Empty**
 
 2. For that empty Object Select **Add Component** and select VRC Contact Receiver
 
