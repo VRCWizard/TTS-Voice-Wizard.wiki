@@ -20,9 +20,15 @@ This feature specifically listens receives data from VRChat for certain features
 
 6. In TTS Voice Wizard need to add the parameter. Since we named it "Boop" we wil name the Counter Avatar Parameter in TTS Voice Wizard ```/avatar/parameters/Boop```. The Message box can be anything but here is a good example ``` 🫵 Boops: {counter}``` where {counter} is the actual number that is incremented.
 
-7. If you have just added a counter to an existing avatar VRChat will not understand that in terms of OSC. You can attemp using the radial menu and nagivateing to OSC > Reset OSC Config... althouugh the most sure way to actually reset the OSC config is by deleting the OSC folder as detailed in [OSC Troubleshooting Step 4](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Troubleshooting)
+![image](https://user-images.githubusercontent.com/101527472/229306182-76ebd63c-fc54-4fdd-b504-2d4e5a9f2fc5.png)
+
+
+7. If you have just added a counter to an existing avatar VRChat will not understand that in terms of OSC. You can attemp using the radial menu and navigating to OSC > Reset OSC Config... although the most sure way to actually reset the OSC config is by deleting the OSC folder as detailed in [OSC Troubleshooting Step 4](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Troubleshooting)
 
 8. Now you can activate the VRChat Listener, you can enable Activate VRChat Listener on Start to enable the feature automatically each time. (You still have to click the big "*Activate VRChat Listener button** the first time).
+
+![image](https://user-images.githubusercontent.com/101527472/229306205-b003e8b8-7174-40af-8e26-1cb7ed4e2558.png)
+
 
 ## Using AFK Message
 1. Activate the VRChat Listener, you can enable Activate VRChat Listener on Start to enable the feature automatically each time. (You still have to click the big "*Activate VRChat Listener button** the first time). 
