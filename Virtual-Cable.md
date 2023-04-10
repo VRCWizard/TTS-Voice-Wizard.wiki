@@ -9,7 +9,7 @@
 4. TTS Voices Wizard Audio Devices
    - Your microphone/input device for TTSVoiceWizard should be whatever microphone you normally use!
    - Your speakers/1st output device for TTSVoiceWizard should be whatever headphones your normally use!
-   - Your speakers/2nd output device for TTSVoiceWizard should be the virtual cable!
+   - Your 2nd output device for TTSVoiceWizard should be the virtual cable!
    - Make sure to enable **USE** the 2nd output device :)
 
 5. External App Microphone Settings (e.g. Vrchat, Discord, any other app/game where you use a microphone)
