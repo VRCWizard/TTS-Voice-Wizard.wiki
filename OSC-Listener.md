@@ -11,7 +11,7 @@
 {averageControllerBattery}  // OSC address: /avatar/parameters/averageControllerBattery
 
 {TCharge} //  lightning bolt emoji if tracker is charging
-{RCharge}  //  lightning bolt emoji if tracker charging
+{RCharge}  //  lightning bolt emoji if right controller charging
 {LCharge}  // lightning bolt emoji if left controller charging 
 {AVGCharge}  // lightning bolt emoji if either controller avg charging 
 
