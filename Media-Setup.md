@@ -26,13 +26,19 @@ Customization
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
 ```
 {bpm}
+{bpmStats} (shows if your heartrate is going up or down)
+
 {averageTrackerBattery}
 {leftControllerBattery}
 {rightControllerBattery}
 {averageControllerBattery}
-{bpmStats} (shows if your heartrate is going up or down)
-{cCharge} (shows if your controllers are charging)
-{tCharge} (shows if your trackers are charging)
+
+
+{TCharge} //  lightning bolt emoji if tracker is charging
+{RCharge}  //  lightning bolt emoji if right controller charging
+{LCharge}  // lightning bolt emoji if left controller charging 
+{AVGCharge}  // lightning bolt emoji if either controller avg charging 
+
 ```
 Example Customized Media Output Text
 ```
@@ -76,13 +82,17 @@ Take a look at [Text Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/T
 - Other Variables requires [OSC Listener Setup](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener)
 ```
 {bpm}
+{bpmStats} (shows if your heartrate is going up or down)
 {averageTrackerBattery}
 {leftControllerBattery}
 {rightControllerBattery}
 {averageControllerBattery}
-{bpmStats} (shows if your heartrate is going up or down)
-{cCharge} (shows if your controllers are charging)
-{tCharge} (shows if your trackers are charging)
+
+{TCharge} //  lightning bolt emoji if tracker is charging
+{RCharge}  //  lightning bolt emoji if right controller charging
+{LCharge}  // lightning bolt emoji if left controller charging 
+{AVGCharge}  // lightning bolt emoji if either controller avg charging 
+
 ```
 Example Customized Media Output Text
 ```
