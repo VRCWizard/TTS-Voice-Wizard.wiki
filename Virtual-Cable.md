@@ -3,7 +3,7 @@
 
 2. To play audio through your microphone download a virtual audio cable, you can find one here: https://vb-audio.com/Cable/
 
-3. **Make sure that your default devices for recording and playback (in control panel> sound) for your computer did not switch to the virtual cable. Or your desktop audio will play through the cable**
+3. **Make sure that your default devices for recording and playback (in control panel> sound) for your computer did not switch to the virtual cable. Or your desktop audio will play through the cable (or other weird stuff)**
    - Do NOT enable Control Panel > Sound "Listen to this device" for the virtual cable (IF YOU ARE A USER PRIOR TO UPDATE v1.0.5 TURN THAT OFF)
 
 4. TTS Voices Wizard Audio Devices
