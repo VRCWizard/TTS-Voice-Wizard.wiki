@@ -1,6 +1,8 @@
 
 Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrapper for [whisper.cpp](https://github.com/ggerganov/whisper.cpp) <br />
 
+Setup instructions no longer required, Whisper models can be downloaded directly in app.
+
 #### STT method "Whisper"
 1. To get started using Whisper Download one of the models below or from the official [whisper.cpp model list](https://huggingface.co/datasets/ggerganov/whisper.cpp)
      - Keep in mind that this implementation of Whisper uses your GPU.
@@ -18,6 +20,6 @@ Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrap
 
 #### Notes
 - Noises that the Whisper AI recognizes are filtered out by default. It can recognize music, keyboard and mouse clicks etc.
-- If you notice that after talking for too long that you end up outputting 2 TTS messages at the same time increase the Max Duration Setting under where you select your model. The default for TTS Voice Wizard is 8.0 or 8 seconds (the message is cut off after 8 seconds).
+- If you notice that after talking for too long that you end up outputting 2 TTS messages at the same time increase the Max Duration Setting under where you select your model. The default for TTS Voice Wizard is 8.0 or 8 seconds (the message is cut off after 8 seconds). (This issue has been solved with the TTS Message Queue System)
 
 
