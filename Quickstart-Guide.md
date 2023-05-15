@@ -77,15 +77,21 @@ This video is the quick start guide in video format.
 
 - Some of these methods require some sort of setup. Click the name of the Text-to-Speech method to take you to its respective wiki page for more information.
 
-| Text-to-Speech Method  | Description | Free Character Pricing |
-| ------------- | ------------- | ------------- |
-| System Speech  | This is the default. It used voices from the voice packages you have installed on your windows system. Any SAPI5 voices you install on your system should work.<br>  - Japanese "Anime Style" Voices for SAPI5: [shigobu/SAPIForVOICEVOX](https://github.com/shigobu/SAPIForVOICEVOX)<br>  - Windows XP Voices (including Microsoft Sam) for SAPI5: [Get WinXP_TTS_Voice_v1.3](https://wink.messengergeek.com/uploads/short-url/8tznlBq2ZpwqOOchX0KpXWwbwZP.exe) (file sourced from [here](https://wink.messengergeek.com/t/guys-i-have-the-sapi5-ttsapp-with-microsoft-sam-downloads/19887)) | Unlimited |
-| [Azure (Recommended)](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service)  | Realistic TTS Voices accessible via API  | 500k characters for free a month **FOREVER** |
-| [Amazon Polly](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Amazon-Polly)  | Realistic TTS Voices accessible via API. These voices are iconically used by many TTS VTubers | 5mill characters (1mill for neural voices) for free each month for the **first 12 months** |
-| TikTok  | Voices accessible for free via the TikTok API (made possible by [Weilbyte's Tiktok TTS](https://weilbyte.github.io/tiktok-tts/) endpoint). Best option if you are looking for high fidelity TTS voices to use without limits  |  Unlimited  |
-| [Moonbase](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Moonbase-TTS)  | Moonbase Alpha style voices (renamed from FonixTalk to Moonbase in update v1.0.3, no longer required x86 version of TTS Voice Wizard). Made possible by [whatsecretproject/SharpTalk](https://github.com/whatsecretproject/SharpTalk) a C# wrapper for FonixTalk the successor to DecTalk | Unlimited |
-| [Glados](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS)  | Glados Voice (requires using Terminal commands to setup) |  Unlimited |
-| [Eleven Labs](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)  | Realistic TTS Voices accessible via API. You can also use any voices you clone in TTS Voice Wizard. (expensive pricing and privacy issues)  |   10k for free a month :( |
+| Text-to-Speech Method  | Included with VoiceWizardPro | Description | Free Character Pricing |
+| ------------- | ------------- | ------------- | ------------- |
+| System Speech  | Included by default | This is the default. It used voices from the voice packages you have installed on your windows system. Any SAPI5 voices you install on your system should work.<br>  - Japanese "Anime Style" Voices for SAPI5: [shigobu/SAPIForVOICEVOX](https://github.com/shigobu/SAPIForVOICEVOX)<br>  - Windows XP Voices (including Microsoft Sam) for SAPI5: [Get WinXP_TTS_Voice_v1.3](https://wink.messengergeek.com/uploads/short-url/8tznlBq2ZpwqOOchX0KpXWwbwZP.exe) (file sourced from [here](https://wink.messengergeek.com/t/guys-i-have-the-sapi5-ttsapp-with-microsoft-sam-downloads/19887)) | Unlimited |
+| [Azure](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Azure-Speech-Service)  | Yes | Realistic TTS Voices accessible via API  | 500k characters for free a month **FOREVER** |
+| [Amazon Polly](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Amazon-Polly)  | Yes | Realistic TTS Voices accessible via API. These voices are iconically used by many TTS VTubers | 5mill characters (1mill for neural voices) for free each month for the **first 12 months** |
+| Google Cloud  | Yes | Realistic TTS Voices only accessible via VoiceWizardPro | N/A |
+| TikTok  | Included by default | Voices accessible for free via the TikTok API (made possible by [Weilbyte's Tiktok TTS](https://weilbyte.github.io/tiktok-tts/) endpoint). Best option if you are looking for high fidelity TTS voices to use without limits  |  Unlimited  |
+| [Moonbase](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Moonbase-TTS)  | Included by default | Moonbase Alpha style voices (renamed from FonixTalk to Moonbase in update v1.0.3, no longer required x86 version of TTS Voice Wizard). Made possible by [whatsecretproject/SharpTalk](https://github.com/whatsecretproject/SharpTalk) a C# wrapper for FonixTalk the successor to DecTalk | Unlimited |
+| [Glados](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Glados-TTS)  | No | Glados Voice (requires using Terminal commands to setup) |  Unlimited |
+| [Eleven Labs](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)  | No | Realistic TTS Voices accessible via API. You can also use any voices you clone in TTS Voice Wizard. (expensive pricing and privacy issues)  |   10k for free a month :( |
+| [Uberduck](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Uberduck-TTS)  | No | Extensive catalog of voices of actors from Movies, TV Shows and Cartoons  | N/A |
+
+###VoiceWizardPro
+**If you don't want to set up each method individually you can become a member of the Ko-Fi to gain instant access to support TTS Methods via 1 universal API key. The supported TTS methods are Microsoft Azure, Amazon Polly and Google Cloud. For more information go [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)
+
 
 
 ## How to get Text in VRChat
