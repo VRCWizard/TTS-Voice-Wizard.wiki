@@ -1,5 +1,5 @@
 # VoiceWizardPro
-The VoiceWizardPro APi allows users to gain access to varies voices such as those available via Microsoft Azure, Amazon Polly and Google Cloud. User may also gain access to translation services via the API depending on their tier.
+The VoiceWizardPro API allows users to gain access to a variety of voices such as those available via Microsoft Azure, Amazon Polly and Google Cloud. User may also gain access to translation services via the API depending on their tier.
 
 ### Tiers
 Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizard/tiers
