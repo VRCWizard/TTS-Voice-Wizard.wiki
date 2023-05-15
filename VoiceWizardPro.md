@@ -17,7 +17,7 @@ Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizar
 
 1. Become Member on the Kofi: https://ko-fi.com/ttsvoicewizard/tiers
 2. Link your Discord to Kofi and join the Discord Server
-3. Navigate to the #get-api-key channel
+3. Navigate to the ```#get-api-key-beta``` channel in Discord
    - To get a key for the first time type: ```/create-key```
    - To refresh your key type: ```/refresh-key```
 4. Your key will be DM'ed to you by the Official TTS Voice Wizard Bot in Discord
