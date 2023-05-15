@@ -1,0 +1,51 @@
+# VoiceWizardPro
+The VoiceWizardPro APi allows users to gain access to varies voices such as those available via Microsoft Azure, Amazon Polly and Google Cloud. User may also gain access to translation services via the API depending on their tier.
+
+### Tiers
+Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizard/tiers
+| Tier  | Price Per Month | TTS Characters Per Month | Translation Character Per Month| Rate Limiting |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Acolyte | $3 | 100,000 | 0 | moderate |  
+| Magician | $5 | 250,000 | 0 | moderate |
+| Witch | $10 | 500,000 | 0 | moderate |
+| Sorcerer| $15 |  500,000 | 500,000 | moderate |
+| Wizard | $20 | 750,000 | 500,000 | low |
+| Archmage| $50 |  2,000,000 | 1,000,000 | low |
+| Deity | $100 | 4,000,000 | 2,000,000 | low |
+
+# How to get API Key
+
+1. Become Member on the Kofi: https://ko-fi.com/ttsvoicewizard/tiers
+2. Link your Discord to Kofi and join the Discord Server
+3. Navigate to the #get-api-key channel
+   - To get a key for the first time type: ```/create-key```
+   - To refresh your key type: ```/refresh-key```
+4. Your key will be DM'ed to you by the Official TTS Voice Wizard Bot in Discord
+
+# Where do I put the API Key?
+1. In TTS Voice Wizard navigate to Speech Provider > VoiceWizard Pro
+
+<p align="center">
+<img src="https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/4dff2875-f7c2-4300-bbb5-aa3b79dc78ba" width="500" height="350" /> <br />
+</p>
+
+2. Make sure "Use Voice Wizard Pro Key" is enabled and copy and paste your key from the discord DM to the "Voice Wizard Pro Key" text field
+
+3. You can now choose whether to use the Pro Key for Azure, Amazon Polly and Translations. (It will automatically be used for Google Cloud voices since those are VoiceWizardPro Only)
+
+<p align="center">
+<img src="https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/5d992744-91cd-4895-b166-8719983e845a" width="500" height="350" /> <br />
+</p>
+
+
+
+
+# Using Voice Wizard Pro
+- You can select the voice you wish to use from the "Text to Speech" Tab under "Voice Customization Options:
+
+<p align="center">
+<img src="https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/ec1be6c4-2c66-4e5c-ba0f-6f4d63d39668" width="500" height="350" /> <br />
+</p>
+
+
+
