@@ -89,8 +89,9 @@ This video is the quick start guide in video format.
 | [Eleven Labs](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)  | No | Realistic TTS Voices accessible via API. You can also use any voices you clone in TTS Voice Wizard. (expensive pricing and privacy issues)  |   10k for free a month :( |
 | [Uberduck](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Uberduck-TTS)  | No | Extensive catalog of voices of actors from Movies, TV Shows and Cartoons  | N/A |
 
-###VoiceWizardPro
-**If you don't want to set up each method individually you can become a member of the Ko-Fi to gain instant access to support TTS Methods via 1 universal API key. The supported TTS methods are Microsoft Azure, Amazon Polly and Google Cloud. For more information go [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)
+## VoiceWizardPro
+
+**If you don't want to set up each method individually you can become a member of the Ko-Fi to gain instant access to support TTS Methods via 1 universal API key. The supported TTS methods are Microsoft Azure, Amazon Polly and Google Cloud. For more information go [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)**
 
 
 
