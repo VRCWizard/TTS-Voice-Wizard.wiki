@@ -4,7 +4,14 @@
 2. To play audio through your microphone download a virtual audio cable, you can find one here: https://vb-audio.com/Cable/
 
 3. **Make sure that your default devices for recording and playback (in control panel> sound) for your computer did not switch to the virtual cable. Or your desktop audio will play through the cable (or other weird stuff)**
+
+   - This means there should be no green icon next to CABLE Input to CABLE Output
+
    - Do NOT enable Control Panel > Sound "Listen to this device" for the virtual cable (IF YOU ARE A USER PRIOR TO UPDATE v1.0.5 TURN THAT OFF)
+
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/604b2133-5119-4f21-87c0-83b9c6367a46)
+
+
 
 4. TTS Voices Wizard Audio Devices
    - Your microphone/input device for TTSVoiceWizard should be whatever microphone you normally use!
