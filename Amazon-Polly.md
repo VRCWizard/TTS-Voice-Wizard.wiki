@@ -1,3 +1,13 @@
+# Consider becoming a VoiceWizardPro member
+
+The VoiceWizardPro API allows you to access Microsoft Azure, Amazon Polly, and the new Google Cloud voices without the need to create and manage multiple accounts. By choosing a tier and becoming a member on https://ko-fi.com/ttsvoicewizard/tiers, you will receive an allotted amount of TTS characters and Translation characters that refresh monthly.
+
+For more information on VoiceWizardPro visit: https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro
+
+**VoiceWizardPro is not required to use AWS Services with TTS Voice Wizard.**
+
+# Amazon Polly
+
 - [Amazon Polly](https://aws.amazon.com/polly/) Voices (enjoy your iconic vtuber voices like "ivy" and "justin")
     - Note: Unlike azure, amazon polly is not always free, upon using an amazon polly free account for the first time you get free usage each month for 12 months after that you can no longer use it for free.
     -  pricing info: https://aws.amazon.com/polly/pricing/
