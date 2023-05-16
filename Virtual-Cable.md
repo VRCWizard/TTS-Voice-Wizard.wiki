@@ -19,7 +19,7 @@
 Example photo with TTS Voice Wizard and VRChat
 ![image](https://user-images.githubusercontent.com/101527472/225780638-dbb7fae6-e365-4dc7-9be9-376418187ac6.png)
 
-
+Warning: if you have 2 devices with the same name, the first device in the list will always be chosen. If you wanted to use the 2nd device in the list consider changing it's name in Control Panel > Sound > properties for the duplication device.
 
 # Alternative Virtual Cables
 1. https://vac.muzychenko.net/en/download.htm (the lite one)
