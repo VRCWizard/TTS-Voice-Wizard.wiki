@@ -91,7 +91,7 @@ This video is the quick start guide in video format.
 
 ## VoiceWizardPro
 
-**If you don't want to set up each method individually you can become a member of the Ko-Fi to gain instant access to support TTS Methods via 1 universal API key. The supported TTS methods are Microsoft Azure, Amazon Polly and Google Cloud. For more information go [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)**
+**If you don't want to set up each method individually you can become a member of the Ko-Fi to gain instant access to supported TTS Methods via 1 universal API key. The supported TTS methods are Microsoft Azure, Amazon Polly and Google Cloud. For more information go [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)**
 
 
 
