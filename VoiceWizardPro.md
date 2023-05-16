@@ -13,6 +13,14 @@ Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizar
 | Archmage| $50 |  2,000,000 | 1,000,000 | low |
 | Deity | $100 | 4,000,000 | 2,000,000 | low |
 
+#### 5/16/2023 Announcement
+I have permanently "discounted" using Amazon Polly and Google voices with pro. Basically your TTS Characters used is about 1/3 as much. So if you typed a 3 letter word you would only increase your usage by 1. (It's rounded so 4 letter word = 1 usage, 5 letter word = 2 usage)
+
+Azure voices are still 1 to 1.
+
+So you could use about 3 times as many characters if you are using Amazon Polly or Google for TTS.
+
+
 # How to get API Key
 
 1. Become Member on the Kofi: https://ko-fi.com/ttsvoicewizard/tiers
