@@ -3,7 +3,7 @@
 - [Installation](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#installation)
 
 - [Speech-to-Text and Text-to-Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#speech-to-text-and-text-to-speech)
-   - [🔌 Playing Audio Through Your Microphone](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#playing-audio-through-your-microphone)
+   - [🔌 Playing Audio Through Your Microphone](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#-playing-audio-through-your-microphone)
    - [🎙️ Speech-to-Text](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#%EF%B8%8F-speech-to-text)
    - [🔊 Text-to-Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#-text-to-speech)
    - [🔑 VoiceWizardPro](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#-voicewizardpro)
