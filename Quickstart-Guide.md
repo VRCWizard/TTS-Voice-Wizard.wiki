@@ -1,3 +1,16 @@
+## Table of Contents
+- [Getting Started Video](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#headers)
+- [Installation](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#emphasis)
+
+- [Speech-to-Text and Text-to-Speech](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#lists)
+   - [Playing Audio Through Your Microphone](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#lists)
+   - [🎙️ Speech Recognition (Speech-to-Text)](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
+   - [🔊 Text-to-Speech](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images)
+   - [🔑 VoiceWizardPro](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#code)
+- [How to get Text in VRChat](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#footnotes)
+- [Can I set hotkey on my VR controllers or mouse for Speech to Text?](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
+- [Spotify / Windows Media Integration for VRChat](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#blockquotes)
+- [OBS Text for Streaming and Recording Videos](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#html)
 
 # Getting Started Video
 
@@ -34,9 +47,7 @@ This video is the quick start guide in video format.
 
 (as of update 1.0.8.9 aspnetcore-runtime is no longer a dependency for the main app)
 
-
-
-# Speech to Text and TTS
+# Speech-to-Text and Text-to-Speech
 - Convert Speech to Text to send through OSC (to VRChat or anywhere else)
 - Text to Speech
 - Do Speech to Text which is then converted to Text to Speech
@@ -48,7 +59,7 @@ This video is the quick start guide in video format.
 3. Consequently your microphone in other application like VRChat, Discord, Overwatch etc. would be the Virtual Cable.
 
 
-## 🎙️ Speech Recognition Methods
+## 🎙️ Speech Recognition (Speech-to-Text)
 - Change the speech to text method from Settings > Audio > Speech to Text
 
 <p align="center">
@@ -67,7 +78,7 @@ This video is the quick start guide in video format.
 | [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper) | AMAZING recognition quality at the cost of computational resources (GPU and RAM). Can have **higher recognition accuracy than Azure** depending on model used. (Experimental implementation) (does not work on x86 version) | Unlimited |
 
 
-## 🔊 TTS Methods
+## 🔊 Text-to-Speech
 
 - Change and use various TTS methods from the **Text to Speech Tab**
 
@@ -89,7 +100,7 @@ This video is the quick start guide in video format.
 | [Eleven Labs](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/ElevenLabs-TTS)  | No | Realistic TTS Voices accessible via API. You can also use any voices you clone in TTS Voice Wizard. (expensive pricing and privacy issues)  |   10k for free a month :( |
 | [Uberduck](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Uberduck-TTS)  | No | Extensive catalog of voices of actors from Movies, TV Shows and Cartoons  | N/A |
 
-## VoiceWizardPro
+## 🔑 VoiceWizardPro
 
 **If you don't want to set up each method individually you can become a member of the Ko-Fi to gain instant access to supported TTS Methods via 1 universal API key. The supported TTS methods are Microsoft Azure, Amazon Polly and Google Cloud. For more information go [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)**
 
