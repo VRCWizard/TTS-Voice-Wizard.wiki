@@ -30,14 +30,7 @@ This video is the quick start guide in video format.
 # Installation
 
 
-1. Download the latest version from [releases](https://github.com/VRCWizard/TTS-Voice-Wizard/releases) 
-    - it will be named something like TTSVoiceWizard-v#.#.#-x64.zip (not the source code)
-    - It is recommend to download the latest release, not pre-release
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/101527472/222817253-229d06e1-4828-4670-8bdd-e9c0e082eb74.png" /> 
-</p>
-
+1. Download the latest version here: [TTSVoiceWizard-v1.3.2.1-x64.zip](https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.3.2.1/TTSVoiceWizard-v1.3.2.1-x64.zip) 
 2. Unzip/extract the files
 3. Run the .exe file 
 
