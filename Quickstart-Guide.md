@@ -1,3 +1,12 @@
+## 🔑 VoiceWizardPro
+
+The VoiceWizardPro API, will allow you to access Microsoft Azure, Amazon Polly, and the new Google Cloud voices without the need to create and manage multiple accounts. By choosing a tier and becoming a member on [Ko-Fi](https://ko-fi.com/ttsvoicewizard/tiers), you will receive an allotted amount of TTS and Translation characters that refresh monthly. This money goes toward server upkeep costs, paying for characters from the respective APIs, and funding future software development. For more information, please visit the [VoiceWizardPro GitHub Wiki page](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)
+
+
+<p align="center">
+<a href='https://ko-fi.com/ttsvoicewizard/tiers' target='_blank'><img height='56' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+ </p>
+
 ## Table of Contents
 - [Getting Started Video](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#getting-started-video)
 - [Installation](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#installation)
@@ -102,9 +111,12 @@ This video is the quick start guide in video format.
 
 ## 🔑 VoiceWizardPro
 
-**If you don't want to set up each method individually you can become a member of the Ko-Fi to gain instant access to supported TTS Methods via 1 universal API key. The supported TTS methods are Microsoft Azure, Amazon Polly and Google Cloud. For more information go [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)**
+The VoiceWizardPro API, will allow you to access Microsoft Azure, Amazon Polly, and the new Google Cloud voices without the need to create and manage multiple accounts. By choosing a tier and becoming a member on [Ko-Fi](https://ko-fi.com/ttsvoicewizard/tiers), you will receive an allotted amount of TTS and Translation characters that refresh monthly. This money goes toward server upkeep costs, paying for characters from the respective APIs, and funding future software development. For more information, please visit the [VoiceWizardPro GitHub Wiki page](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)
 
 
+<p align="center">
+<a href='https://ko-fi.com/ttsvoicewizard/tiers' target='_blank'><img height='56' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+ </p>
 
 ## How to get Text in VRChat
 -  [Text for VRChat Setup Guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Text-Setup)
