@@ -4,8 +4,8 @@
 
 - [Speech-to-Text and Text-to-Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#speech-to-text-and-text-to-speech)
    - [🔌 Playing Audio Through Your Microphone](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#playing-audio-through-your-microphone)
-   - [🎙️ Speech-to-Text](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#%EF%B8%8F-speech-recognition-speech-to-text)
-   - [🔊 Text-to-Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#-text-to-speech
+   - [🎙️ Speech-to-Text](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#%EF%B8%8F-speech-to-text)
+   - [🔊 Text-to-Speech](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#-text-to-speech)
    - [🔑 VoiceWizardPro](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#-voicewizardpro)
 - [How to get Text in VRChat](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#how-to-get-text-in-vrchat)
 - [Can I set hotkey on my VR controllers or mouse for Speech to Text?](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Quickstart-Guide#can-i-set-hotkey-on-my-vr-controllers-or-mouse-for-speech-to-text)
@@ -53,7 +53,7 @@ This video is the quick start guide in video format.
 - Do Speech to Text which is then converted to Text to Speech
 
 
-##🔌 Playing Audio Through Your Microphone
+## 🔌 Playing Audio Through Your Microphone
 1. First, you will need to [download and set up a virtual cable](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Virtual-Cable)
 2. You will then need to change TTS Voice Wizard's **output device**  to the **virtual cable** allowing you to play the System Speech TTS through your microphone.
 3. Consequently your microphone in other application like VRChat, Discord, Overwatch etc. would be the Virtual Cable.
