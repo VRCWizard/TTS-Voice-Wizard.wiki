@@ -23,11 +23,12 @@ The VoiceWizardPro API, will allow you to access Microsoft Azure, Amazon Polly, 
 
 # Getting Started Video
 
+The [Tutorial Video](https://youtu.be/Q4kaXcA74Bo) will run you through the essentials of the guide.
+
 <p align="center">
 <a href="https://youtu.be/Q4kaXcA74Bo"><img alt="Getting Started with TTS Voice Wizard" src="https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/c0a0f607-e087-47a2-95b3-f0cf7fb2c94e"></a>
   </p>
 
-This video is the quick start guide in video format.
 
 
 # Installation
