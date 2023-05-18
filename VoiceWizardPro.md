@@ -26,7 +26,7 @@ So you could use about 3 times as many characters if you are using Amazon Polly 
 
 1. Become Member on the Kofi: https://ko-fi.com/ttsvoicewizard/tiers
 2. Link your Discord to Kofi and join the Discord Server
-    - If you did not receive your discord role automatically please check out this[article on collecting discord benefits](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-Do-I-Join-a-Creator-s-Discord-Server-)
+    - If you did not receive your discord role automatically please check out this [article on collecting discord benefits](https://help.ko-fi.com/hc/en-us/articles/8664701197073-How-Do-I-Join-a-Creator-s-Discord-Server-)
 3. Navigate to the ```#get-api-key-beta``` channel in Discord
    - To get a key for the first time type: ```/create-key```
    - To refresh your key type: ```/refresh-key```
