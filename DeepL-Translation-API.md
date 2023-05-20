@@ -1,3 +1,11 @@
+# Consider becoming a VoiceWizardPro member
+
+The VoiceWizardPro API allows you to access Microsoft Azure, Amazon Polly, and the new Google Cloud voices without the need to create and manage multiple accounts. By choosing a tier and becoming a member on https://ko-fi.com/ttsvoicewizard/tiers, you will receive an allotted amount of TTS characters and Translation characters that refresh monthly.
+
+For more information on VoiceWizardPro visit: https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro
+
+**VoiceWizardPro is not required to use Translation Services with TTS Voice Wizard.**
+
 # What does DeepL do in TTS Voice Wizard?
 DeepL Translation API is a method to translate text in TTS Voice Wizard. Azure Text to Text translation pricing is not the best that's why TTS Voice Wizard only uses Azure's Speech to Text translations (which have better pricing for some reason). So DeepL is an option to translate any text other than when using Azure Speech to Text for Translating. For example, when you press the "TTS" button or when using another method for speech recognition such as Vosk, System Speech or Web Captioner. 
 # How do I get DeepL for translating?
