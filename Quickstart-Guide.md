@@ -34,7 +34,8 @@ The [Tutorial Video](https://youtu.be/Q4kaXcA74Bo) will run you through the esse
 # Installation
 
 
-#### 1. **Download the latest version here: [TTSVoiceWizard-v1.3.2.1-x64.zip](https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.3.2.1/TTSVoiceWizard-v1.3.2.1-x64.zip)**
+1. Download the latest version here:  <br />
+<a href="https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.3.2.5/TTSVoiceWizard-v1.3.2.5-x64.zip"><img src="https://custom-icon-badges.demolab.com/badge/-Download-F25278?style=for-the-badge&logo=download&logoColor=white"></a>
 2. Unzip/extract the files
 3. Run the .exe file 
 
