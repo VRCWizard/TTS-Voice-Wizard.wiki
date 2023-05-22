@@ -6,6 +6,11 @@ For more information on VoiceWizardPro visit: https://github.com/VRCWizard/TTS-V
 
 **VoiceWizardPro is not required to use AWS Services with TTS Voice Wizard.**
 
+<p align="center">
+<a href='https://ko-fi.com/ttsvoicewizard/tiers' target='_blank'><img height='56' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+ </p>
+
+
 # Amazon Polly
 
 - [Amazon Polly](https://aws.amazon.com/polly/) Voices (enjoy your iconic vtuber voices like "ivy" and "justin")
