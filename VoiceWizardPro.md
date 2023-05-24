@@ -22,6 +22,8 @@ Azure voices are still 1 to 1.
 
 So you could use about 3 times as many characters if you are using Amazon Polly or Google for TTS.
 
+#### 5/23/2023 Announcement
+All Tiers now have some translation characters
 
 # How to get API Key
 
