@@ -6,10 +6,11 @@ The VoiceWizardPro API allows you to access Microsoft Azure, Amazon Polly, and t
 Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizard/tiers
 | Tier  | Price Per Month | TTS Characters Per Month | Translation Character Per Month| Rate Limiting |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Acolyte | $3 | 100,000 | 0 | moderate |  
-| Magician | $5 | 250,000 | 0 | moderate |
-| Witch | $10 | 500,000 | 0 | moderate |
+| Acolyte | $3 | 100,000 | 50,000 | moderate |  
+| Magician | $5 | 250,000 | 50,000 | moderate |
+| Witch | $10 | 500,000 | 100,000 | moderate |
 | Sorcerer| $15 |  500,000 | 500,000 | moderate |
+| Warlock | $18 | 1,000,000 | 100,000 | low |
 | Wizard | $20 | 750,000 | 500,000 | low |
 | Archmage| $50 |  2,000,000 | 1,000,000 | low |
 | Deity | $100 | 4,000,000 | 2,000,000 | low |
