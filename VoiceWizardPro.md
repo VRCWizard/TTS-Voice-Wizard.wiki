@@ -8,6 +8,7 @@ Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizar
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Acolyte | $3 | 100,000 | 50,000 | moderate |  
 | Magician | $5 | 250,000 | 50,000 | moderate |
+| Enchanter | $6 | 0 | 500,000 | moderate |
 | Witch | $10 | 500,000 | 100,000 | moderate |
 | Sorcerer| $15 |  500,000 | 500,000 | moderate |
 | Warlock | $18 | 1,000,000 | 100,000 | low |
