@@ -46,6 +46,7 @@
 
 - If the OSC Debug appears to be empty then it is possible another program other than VRChat is listening on port 9000
     - There have also been several cases where a VPN has blocked OSC, try disabling your VPN and trying again.
+    - try restarting your computer before following stuff below
 - Open console/terminal on your windows machine.
 - Type ``` netstat -aon | findstr 9000  ``` into console
 - Scroll past TCP ports to find UDP ports 
