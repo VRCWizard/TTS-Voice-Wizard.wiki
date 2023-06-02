@@ -2,9 +2,11 @@
 
 The VoiceWizardPro API allows you to access Microsoft Azure, Amazon Polly, and the new Google Cloud voices without the need to create and manage multiple accounts. By choosing a tier and becoming a member on https://ko-fi.com/ttsvoicewizard/tiers, you will receive an allotted amount of TTS and Translation characters that refresh monthly.
 
+Speech-to-Text or speech recognition with DeepGram has recently been added to Pro.
+
 ### Tiers
 Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizard/tiers
-| Tier  | Price Per Month | TTS Characters Per Month | Translation Character Per Month |Speech Recognition Hours | Rate Limiting |
+| Tier  | Price Per Month | TTS Characters Per Month | Translation Character Per Month |Speech Recognition Hours (DeepGram) | Rate Limiting |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Acolyte | $3 | 100,000 | 50,000 | 1 | moderate |  
 | Magician | $5 | 250,000 | 50,000 | 3 | moderate |
