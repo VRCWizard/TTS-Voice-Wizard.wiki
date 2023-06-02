@@ -26,6 +26,9 @@ So you could use about 3 times as many characters if you are using Amazon Polly 
 #### 5/23/2023 Announcement
 All Tiers now have some translation characters
 
+#### 6/2/2023 Announcement
+DeepGram Speech Recognition added to Pro (pre-release)
+
 # How to get API Key
 
 1. Become Member on the Kofi: https://ko-fi.com/ttsvoicewizard/tiers
