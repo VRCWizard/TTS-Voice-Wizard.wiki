@@ -67,4 +67,30 @@ DeepGram Speech Recognition added to Pro (pre-release)
 </p>
 
 
+## DeepGram Recognition
+- Select Deepgram (Pro Only) from Settings > Audio 
+
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/d007ce38-0680-49d8-93f7-a593d4d86756)
+
+- Go to the Speech Provider > Voice Wizard Pro and scroll down to DeepGram Recogntion.
+
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/dfde059b-3a60-4017-b358-e04d03e8d84a)
+
+### Adjusting Settings
+
+#### Silence Threshold 
+- Click you're speech to text hotkey (Ctrl + G) by default to activate speech recognition while in this tab.
+- Monitor The dial
+
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/8358977d-da90-4ba8-8e13-ef221cfe578a)
+
+- If the **needle seems to ignore your voice** then your environment is really quiet and you need to more the slider to the left towards **silent**.
+- If needle seems to **think you're talking when you aren't** you have a loud environment and you need to move the slider to the right towards **loud**. 
+
+#### Audio Duration
+- Minimum Audio Duration is the shortest duration a audio clip can have in seconds
+- Maximum audio duration is the longest duration an audio clip can have with a soft cap of 25 seconds and a hard cap in the API of 30 seconds.
+
+
+
 
