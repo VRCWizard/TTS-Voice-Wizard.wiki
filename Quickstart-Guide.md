@@ -93,6 +93,7 @@ The [Tutorial Video](https://youtu.be/Q4kaXcA74Bo) will run you through the esse
 | [Vosk](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Vosk) | Ok recognition quality at the cost of computational resources (CPU and RAM). Can have **higher recognition quality than Web Captioner** depending on model used. (does not work on x86 version) | Unlimited  |
 | [Web Captioner](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Web-Captioner) | Ok recognition quality using "Web Speech API" through Web Captioner. Only available on Google Chrome. Multi-Language support. | Unlimited  |
 | [Whisper](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Whisper) | AMAZING recognition quality at the cost of computational resources (GPU and RAM). Can have **higher recognition accuracy than Azure** depending on model used. (Experimental implementation) (does not work on x86 version) | Unlimited |
+| [DeepGram](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro#deepgram-recognition) | Similar quality to Azure Recognition | Only available with [Voice Wizard Pro](https://ko-fi.com/ttsvoicewizard/tiers), limits vary with selected tier|
 
 
 ## 🔊 Text-to-Speech
