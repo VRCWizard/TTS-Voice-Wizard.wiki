@@ -85,7 +85,13 @@ DeepGram Speech Recognition added to Pro (pre-release)
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/8358977d-da90-4ba8-8e13-ef221cfe578a)
 
 - If the **needle seems to ignore your voice** then your environment is really quiet and you need to more the slider to the left towards **silent**.
+
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/e000ed05-9841-4eb0-b0b7-fc3c290969c3)
+
 - If needle seems to **think you're talking when you aren't** you have a loud environment and you need to move the slider to the right towards **loud**. 
+
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/aed02ad4-c7c4-4035-9eed-48195c2ad7ee)
+
 
 #### Audio Duration
 - Minimum Audio Duration is the shortest duration a audio clip can have in seconds
