@@ -32,7 +32,7 @@ This video just runs through the instructions on this page.
 
 
 
-2. After making your account you will need to create a speech service to get your Key and Region. You will enter this information in in the "Microsoft Azure Cognitive Service" tab located in "Settings" <br />
+2. After making your account you will need to create a speech service to get your Key and Region. You will enter this information in the "Microsoft Azure Cognitive Service" tab located in "Settings" <br />
 3. **Follow this video to get your key and region information:**<br />
 [![How to get your Key and Region](https://user-images.githubusercontent.com/101527472/181855148-a90bdabb-f997-4e5e-b574-d32b6bbe3035.png)](https://youtube.com/clip/Ugkxe7HlljnV9iwlI7AnAOx6YJSDus7K1GZF "How to get your Key and Region")
 
