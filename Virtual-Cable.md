@@ -7,7 +7,7 @@
 
    - This means there should be no green icon next to CABLE Input to CABLE Output
 
-   - Do NOT enable Control Panel > Sound "Listen to this device" for the virtual cable (THIS IS FOR IF YOU ARE A USER PRIOR TO UPDATE v1.0.5 TURN THAT OFF)
+   - Do NOT enable Control Panel > Sound "Listen to this device" for the virtual cable (IF YOU ARE A USER PRIOR TO UPDATE v1.0.5 TURN THAT OFF)
 
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/604b2133-5119-4f21-87c0-83b9c6367a46)
 
