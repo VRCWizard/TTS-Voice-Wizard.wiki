@@ -45,7 +45,7 @@ The [Tutorial Video](https://youtu.be/Q4kaXcA74Bo) will run you through the esse
 
 
 1. Download the latest version here:  <br />
-<a href="https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.3.8/TTSVoiceWizard-v1.3.8-x64.zip"><img src="https://custom-icon-badges.demolab.com/badge/-Download-F25278?style=for-the-badge&logo=download&logoColor=white"></a>
+<a href="https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.4.1.5/TTSVoiceWizard-v1.4.1.5-x64.zip"><img src="https://custom-icon-badges.demolab.com/badge/-Download-F25278?style=for-the-badge&logo=download&logoColor=white"></a>
 2. Unzip/extract the files
 3. Run the .exe file 
 
@@ -142,6 +142,8 @@ The VoiceWizardPro API, will allow you to access Microsoft Azure, Amazon Polly, 
 
 
 # Spotify / Windows Media Integration for VRChat
+This [Tutorial Video](https://youtu.be/6-zFSiRFu-A) will show you how to display your 'Now Playing Song' in VRChat.
+<a href="https://youtu.be/6-zFSiRFu-A"><img alt="How to display your 'Now Playing Song' in VRChat" src="https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/006011c4-887f-4126-bc3a-50d015580f26"></a>
 -  [Media integration setup guide](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Media-Setup)
     - Used to display the details of the song you are listening to in text
 
