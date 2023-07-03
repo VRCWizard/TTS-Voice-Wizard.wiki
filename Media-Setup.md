@@ -2,6 +2,11 @@ This feature does not allow you to show your local time, GPU, CPU, RAM or... loc
 
 Note: The ability to show Current Time has been added as a button, although it is not available for continuous output.
 
+# Media Integration Tutorial Video
+This [Tutorial Video](https://youtu.be/6-zFSiRFu-A) will show you how to display your 'Now Playing Song' in VRChat.
+
+<a href="https://youtu.be/6-zFSiRFu-A"><img alt="How to display your 'Now Playing Song' in VRChat" src="https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/006011c4-887f-4126-bc3a-50d015580f26"></a>
+
 # Windows Media Mode Setup
 1. Using the new windows media setup is as easy as flipping a switch. Navigate to **Addons > Media Integration** and simply **Enable Windows Media Mode**.
 2. If you have another media source such as a browser, check mark it in the **Approved Media Source List**.
