@@ -158,7 +158,7 @@ This [Tutorial Video](https://youtu.be/6-zFSiRFu-A) will show you how to display
 
 ![image](https://user-images.githubusercontent.com/101527472/227837089-77442f66-ca9b-4c81-a756-7eb3299a548e.png)
 
-- Go to OBS, create a text source then tick "Read from file" then select "TextOut/OBSText.txt" located in the TTS Voice Wizard download folder.
+- Go to OBS, create a text source then tick "Read from file" then select "Output/TextOutput/OBSText.txt" located in the TTS Voice Wizard download folder.
     - Note that this feature will not work if you disable outputting transcript to log
 
 <p align="center">
