@@ -59,7 +59,8 @@ Quest controller battery life is not supported with XSOverlay as shown in this i
 
 ## How to connect HRtoVRChat_OSC heartrate OSC data 
 - https://github.com/200Tigersbloxed/HRtoVRChat_OSC
-    - only thing you would change in the setup process is for port in HRtoVRChat_OSC it should be changed to TTS Voice Wizard (4026 or what ever you changed to receive port to) </br>
+- only thing you would change in the setup process is for port in HRtoVRChat_OSC to be changed to TTS Voice Wizard (4026 or what ever you changed the receive port to) 
+</br>
 
 ![image](https://user-images.githubusercontent.com/101527472/212259695-e9f289a4-03bd-468c-811c-f6f6d13f904b.png)
 ![image](https://user-images.githubusercontent.com/101527472/212259763-4ea0dc48-884c-4b0b-9961-92b9a2f154c9.png)
