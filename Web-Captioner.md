@@ -16,4 +16,7 @@
 - You can then enable speech to text to speech in TTS Voice Wizard and start captioning in Web Captioner
 ![image](https://user-images.githubusercontent.com/101527472/211923652-c34403b9-471c-4f4e-a9a2-e8c3271ef076.png)
 
+## Troubleshooting
+For ```Access Denied``` Error, run TTS Voice Wizard as admin or grant permission to the url. Relevant Info: https://stackoverflow.com/questions/4019466/httplistener-access-denied
+
 
