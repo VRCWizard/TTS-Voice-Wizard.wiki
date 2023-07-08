@@ -5,7 +5,7 @@
 
 3. **Make sure that your default devices for recording and playback (in control panel> sound) for your computer did not switch to the virtual cable. Or your desktop audio will play through the cable (or other weird stuff)**
 
-   - This means there should be no green icon next to CABLE Input to CABLE Output
+   - This means there should be no green icon next to CABLE Input or CABLE Output
 
    - Do NOT enable Control Panel > Sound "Listen to this device" for the virtual cable (IF YOU ARE A USER PRIOR TO UPDATE v1.0.5 TURN THAT OFF)
 
