@@ -137,6 +137,7 @@ The VoiceWizardPro API, will allow you to access Microsoft Azure, Amazon Polly, 
     - [App to bind key combinations to your mouse](https://www.youtube.com/watch?v=yAnf3rSjxVo)
 - Make sure TTSVoiceWizard is not running then set a button to "ctrl + g" (the default key bind) 
     - Close TTS Voice Wizard before doing this, if it is running it will steal the input
+- Additionally, you can add a bool for ```/avatar/parameters/DoSpeechToText``` to your avatar to toggle speech-to-text
 
 
 
