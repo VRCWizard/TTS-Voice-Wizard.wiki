@@ -4,8 +4,6 @@ The VoiceWizardPro API allows you to access Microsoft Azure, Amazon Polly, and t
 
 For more information on VoiceWizardPro visit: https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro
 
-**VoiceWizardPro is not required to use Translation Services with TTS Voice Wizard.**
-
 <p align="center">
 <a href='https://ko-fi.com/ttsvoicewizard/tiers' target='_blank'><img height='56' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
  </p>
