@@ -36,5 +36,12 @@ This feature specifically listens receives data from VRChat for certain features
 3. Write a funny message
 4. go afk :p
 
+## Activating Speech to Text via avatar
+1. Activate the VRChat Listener, you can enable Activate VRChat Listener on Start to enable the feature automatically each time. (You still have to click the big "*Activate VRChat Listener button** the first time). 
+2. Add a bool to your avatar for ``/avatar/parameters/DoSpeechToText``
+3. Speech to Text will be activated whenever a bool is sent (If the method can be toggled then sending another true bool would also deactivate the speech to text)
+4. ``"/avatar/parameters/stt_listening"`` is a parameter sent automatically by TTS Voice Wizard and can be used to determine if Speech to Text is currently listening or not.
+
+
 ##### Disclaimer: ONLY 1 OSC APP CAN LISTEN TO VRCHAT ON PORT 9001. IF YOU HAVE ANOTHER OSC APP OPEN THAT ALSO RECEIVES ON PORT 9001 ONLY THE APP WITH THE LISTENER FOR 9001 THAT WAS ACTIVATED FIRST WILL WORK
 
