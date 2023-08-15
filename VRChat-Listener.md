@@ -36,7 +36,7 @@ This feature specifically listens receives data from VRChat for certain features
 3. Write a funny message
 4. go afk :p
 
-## Activating Speech to Text via avatar
+## Activating Speech to Text via Avatar
 1. Activate the VRChat Listener, you can enable Activate VRChat Listener on Start to enable the feature automatically each time. (You still have to click the big "*Activate VRChat Listener button** the first time). 
 2. Add a bool to your avatar for ``/avatar/parameters/DoSpeechToText``
 3. Speech to Text will be activated whenever a bool is sent (If the method can be toggled then sending another true bool would also deactivate the speech to text)
