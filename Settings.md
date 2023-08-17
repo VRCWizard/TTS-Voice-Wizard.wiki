@@ -50,11 +50,11 @@
 #### Delay Debug (ms)
 - The delay in-between message chunks, too short of a delay can cause parts of the display to be blank for some users. This needs to be scaled with FPS. Lower frames require a larger Delay Debug. The default being 250 ms (a quarter of a second) seems to be the sweet spot.
 #### Clear KAT
-- 
+- Clears the text from the kat display
 #### Hide KAT
-- 
+- Hides the kat display
 #### Replay KAT
-- 
+- Manually repeat the last message
 
 
 ## Output
