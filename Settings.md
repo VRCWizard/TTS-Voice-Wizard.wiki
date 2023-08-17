@@ -7,7 +7,9 @@
 #### Close Home Screen Banner on Start
 - Disposes of WebViewer resources from the home tab immediately after launch
 #### Auto Clear TTS Text Box Field
-- Clearing the Text to Speech text field after clicking the Play button.
+- Clears the Text to Speech text field after clicking the Play button.
+#### Auto Send TTS (for copy/paste)
+- Automatically sends a TTS Message when the Text to Speech text field is changed. Primary for use in quickly copy and pasting text. 
 #### Disable Windows Media (Debug)
 - When this toggle is enabled Windows Media Mode will not be initialized on program launch an be unusable
 - Requires restarting the application
@@ -38,5 +40,26 @@
 ## General Text
 ## Chatbox
 ## KillFrenzy Avatar Text (KAT)
+
+#### Send Text to VRChat with KAT
+- Send OSC Messages to the Kill Frenzy Avatar Text
+#### Auto Replay KAT
+- Constantly refreshes the KAT text. This is useful since Text only shows for users that are looking at the display when it is outputting
+#### KAT Sync Parameters
+- How messages are chunked, this should match the value you selected in Unity.
+#### Delay Debug (ms)
+- The delay in-between message chunks, too short of a delay can cause parts of the display to be blank for some users. This needs to be scaled with FPS. Lower frames require a larger Delay Debug. The default being 250 ms (a quarter of a second) seems to be the sweet spot.
+#### Clear KAT
+- 
+#### Hide KAT
+- 
+#### Replay KAT
+- 
+
+
 ## Output
+#### OBS Text (streaming overlay)
+- 
+#### Save TTS Messages to Wave File
+- 
 
