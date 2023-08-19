@@ -4,11 +4,14 @@
 <br> (Gif borrowed from [KillFrenzyAvatarText](https://github.com/killfrenzy96/KillFrenzyAvatarText/))</br>
 - Both text output options are on by default in TTS Voice Wizard > Settings > Text Ouput 
     - So you don't have to mess with this
-![image](https://user-images.githubusercontent.com/101527472/198512265-3c8c51a6-2715-4abd-893b-4cdd6152e844.png)
+
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/23789a32-8dd7-4e17-aebe-aed7b73e9a5d)
+
 
 ## Option 1: VRChat Chatbox
 - You can now use the new VRChat Chatboxes by default <br />
 - Example image of the VRChat Chatbox
+
 ![image](https://user-images.githubusercontent.com/101527472/198512098-ea1b84a5-4ca9-4aac-84cb-46f86d1683e2.png)
 
 
