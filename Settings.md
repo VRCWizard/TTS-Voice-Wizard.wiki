@@ -23,7 +23,7 @@
 - Delay After No TTS (ms)
     - set the amount of time to wait for moving to the next message for "No TTS" Messages
 - Smart String Splitting
- - Automatically break a message longer than the specified character limit into multiple messages
+   - Automatically break a message longer than the specified character limit into multiple messages
 
 
 ### Hotkeys
