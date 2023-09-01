@@ -31,6 +31,11 @@ Warning: if you have 2 devices with the same name, the first device in the list 
 # Alternative Virtual Cables
 1. https://vac.muzychenko.net/en/download.htm (the lite one)
 
+# Virtual Cable Troubleshooting
+- If the cable suddenly seems to no longer function, check if Input or Output cable is muted/deafened
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/ea364070-efe0-4581-a80e-2458048d3b9d)
+
+
 
 # Old Instructions (version prior to v1.0.5) (with only 1 output device)
 
