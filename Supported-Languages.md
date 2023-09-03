@@ -1,6 +1,8 @@
+[Get Voice Wizard Pro Key](https://ko-fi.com/ttsvoicewizard/tiers)
+
+[Get DeepL Key](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/DeepL-Translation-API)
+
 - Note that ``Latin`` and ``Esperanto`` are only available as target languages not source (spoken) languages
-    - [Get Voice Wizard Pro Key](https://ko-fi.com/ttsvoicewizard/tiers)
-    - [Get DeepL Key](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/DeepL-Translation-API)
 
 | Language             | DeepL   | Voice Wizard Pro |
 |----------------------|:-------:|:------:|
