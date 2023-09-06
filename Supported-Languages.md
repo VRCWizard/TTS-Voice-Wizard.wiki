@@ -60,7 +60,7 @@
 | Spanish              | ✅       | ✅     |
 | Swahili              | ❌       | ✅     |
 | Swedish              | ✅       | ✅     |
-| Taiwanese              | ❌       |  ❌  |
+| Taiwanese            | ❌       |  ❌    |
 | Tamil                | ❌       | ✅     |
 | Telugu               | ❌       | ✅     |
 | Thai                 | ❌       | ✅     |
