@@ -20,6 +20,9 @@
 
 4. Click Connect Pulsoid
 
+![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/50eb8d10-ab90-4d3b-a418-01f6c06bf62f)
+
+
 ## Other Settings
 - You can change the update interval to change how quickly heartrate is refreshed for TTS Voice Wizard (Not how often it receives data from Pulsoid, that is dependent on how often your HR Device updates)
 
