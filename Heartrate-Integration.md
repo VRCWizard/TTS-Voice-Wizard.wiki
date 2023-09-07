@@ -1,6 +1,6 @@
 #How to connect a heartrate device to TTS Voice Wizard
 
-# Pulsoid
+# Option 1 - Pulsoid
 1. Navigate to Integration > Heartrate + OSC Listener
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/b3de2f9e-6e5c-42db-802f-01f8b28b2c6d)
 
@@ -33,4 +33,7 @@
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/81f2de47-6b5d-4243-b1e9-5fcd362587b8)
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/484f513f-b474-4dcb-973a-78f88308fdd5)
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/574d87f7-f1fc-4060-b7c0-34dfe5802aab)
+
+# Option 2 - Connect HRtoVRChat_OSC to TTS Voice Wizard
+1. instructions [here](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/OSC-Listener#how-to-connect-hrtovrchat_osc-heartrate-osc-data)
 
