@@ -6,7 +6,7 @@
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/b3de2f9e-6e5c-42db-802f-01f8b28b2c6d)
 
 2. Click "get Pulsoid Authorization Token' and authorize TTS Voice Wizard
-   a. If you haven't already you should follow the steps to make a Pulsoid account and connection your HR device to Pulsoid by following the **FIRST 3 STEPS** [here](https://www.blog.pulsoid.net/post/how-to-add-real-heart-rate-to-stream)
+   - If you haven't already you should follow the steps to make a Pulsoid account and connection your HR device to Pulsoid by following the **FIRST 3 STEPS** [here](https://www.blog.pulsoid.net/post/how-to-add-real-heart-rate-to-stream)
 
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/f18c978d-45cc-401f-b1dc-a1cbb77cf556)
 
