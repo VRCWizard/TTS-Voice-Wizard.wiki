@@ -4,6 +4,8 @@ The VoiceWizardPro API allows you to access **Microsoft Azure**, **Amazon Polly*
 
 Speech-to-Text or speech recognition with DeepGram has recently been added to Pro.
 
+### You can subscribe to Voice Wizard Pro via [Kofi](https://ko-fi.com/ttsvoicewizard/tiers) or [Patreon](patreon.com/ttsvoicewizard)
+
 ### Tiers
 Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizard/tiers
 | Tier  | Price Per Month | TTS Characters Per Month | Translation Character Per Month |Speech Recognition Hours (DeepGram) | Rate Limiting |
