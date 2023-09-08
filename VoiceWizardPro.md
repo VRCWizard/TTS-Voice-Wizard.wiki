@@ -40,6 +40,7 @@ So you could use about 3 times as many characters if you are using Amazon Polly 
 
 #### 9/8/2023 Announcement
 - Support added for for 40 new languages
+- Tiers above Acolyte now have 1000 max characters per request (Acolyte still has 300 per request)
 
 # How to get API Key
 
