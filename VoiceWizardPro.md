@@ -29,7 +29,7 @@ Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizar
 
 - Azure (and IBM Watson) voices are still 1 to 1.
 
-So you could use about 3 times as many characters if you are using Amazon Polly or Google for TTS.
+- So you could use about 3 times as many characters if you are using Amazon Polly or Google for TTS.
 
 #### 5/23/2023 Announcement
 - All Tiers now have some translation characters
