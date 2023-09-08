@@ -30,16 +30,16 @@ Azure voices are still 1 to 1.
 So you could use about 3 times as many characters if you are using Amazon Polly or Google for TTS.
 
 #### 5/23/2023 Announcement
-All Tiers now have some translation characters
+- All Tiers now have some translation characters
 
 #### 6/2/2023 Announcement
-DeepGram Speech Recognition added to Pro (pre-release)
+- DeepGram Speech Recognition added to Pro (pre-release)
 
 #### 7/7/2023
-Support added for TTS Voices from IBM Watson
+- Support added for TTS Voices from IBM Watson
 
 #### 9/8/2023 Announcement
-Support added for for 40 new languages
+- Support added for for 40 new languages
 
 # How to get API Key
 
