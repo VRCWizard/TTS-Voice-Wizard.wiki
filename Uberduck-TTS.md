@@ -1,4 +1,4 @@
-1. You will need a creator account to access the Uberduck API which is $10 a month https://app.uberduck.ai/pricing
+1. ~~You will need a creator account to access the Uberduck API which is $10 a month https://app.uberduck.ai/pricing~~ You should be able to try the API for free
 
 2. Get Uberduck API Key and Secret
 
