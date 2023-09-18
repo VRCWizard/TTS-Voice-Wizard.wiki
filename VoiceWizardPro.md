@@ -4,9 +4,9 @@ The VoiceWizardPro API allows you to access **Microsoft Azure**, **Amazon Polly*
 
 Speech-to-Text or speech recognition with DeepGram has recently been added to Pro.
 
-### You can subscribe to Voice Wizard Pro via [Kofi](https://ko-fi.com/ttsvoicewizard/tiers) or [Patreon](https://www.patreon.com/ttsvoicewizard)
+#### You can subscribe to Voice Wizard Pro via [Kofi](https://ko-fi.com/ttsvoicewizard/tiers) or [Patreon](https://www.patreon.com/ttsvoicewizard)
 
-### Tiers
+## Tiers
 Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizard/tiers
 | Tier  | Price Per Month | TTS Characters Per Month | Translation Character Per Month |Speech Recognition Hours (DeepGram) | Rate Limiting |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -22,7 +22,7 @@ Here is the break down of the tiers available at https://ko-fi.com/ttsvoicewizar
 
 ### [Supported Languages](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Supported-Languages)
 
-### Pro Changelog
+# Pro Changelog
 
 #### 5/16/2023 Announcement
 - I have permanently "discounted" using Amazon Polly and Google voices with pro. Basically your TTS Characters used is about 1/3 as much. So if you typed a 3 letter word you would only increase your usage by 1. (It's rounded so 4 letter word = 1 usage, 5 letter word = 2 usage)
