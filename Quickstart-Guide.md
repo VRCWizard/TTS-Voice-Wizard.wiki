@@ -1,11 +1,27 @@
-## 🔑 VoiceWizardPro
+## 🔑 Unlock VoiceWizardPro Benefits!
+Subscribe to [Ko-Fi](https://ko-fi.com/ttsvoicewizard/tiers) or [Patreon](https://www.patreon.com/ttsvoicewizard) and experience a world of powerful features that will transform your TTS and translation experience:
 
-The VoiceWizardPro API, will allow you to access Microsoft Azure, Amazon Polly, and the new Google Cloud voices without the need to create and manage multiple accounts. By choosing a tier and becoming a member on [Ko-Fi](https://ko-fi.com/ttsvoicewizard/tiers), you will receive an allotted amount of TTS and Translation characters that refresh monthly. This money goes toward server upkeep costs, paying for characters from the respective APIs, and funding future software development. For more information, please visit the [VoiceWizardPro GitHub Wiki page](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro)
+- ✨ Instant Access to Premium Voices: Enjoy hundreds of voices from leading cloud services, including:
+    - Microsoft Azure
+    - Amazon Polly
+    - Google Cloud
+    - IBM Watson
+
+- 🌍 Multilingual Magic: Translate your voices into [70+ supported languages](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/Supported-Languages), talk to your friends from all over the world
+
+- 🎤 Crystal-Clear Transcriptions: Gain access to speech recognition through [DeepGram's Nova-2 model](https://deepgram.com/learn/nova-2-speech-to-text-api), the fastest and most accurate speech-to-text API.
+
+Your subscription not only enhances your capabilities but also supports future development:
+
+- 💪 Empower Ongoing Development: Your contribution assists in server upkeep, covers character costs from premium APIs, and fuels future software innovations.
+
+Ready to elevate your TTS game? Dive into VoiceWizardPro now! For detailed insights, explore our [VoiceWizardPro GitHub Wiki page](https://github.com/VRCWizard/TTS-Voice-Wizard/wiki/VoiceWizardPro).
+
+Unlock the power of VoiceWizardPro today! 🚀
 
 
-<p align="center">
-<a href='https://ko-fi.com/ttsvoicewizard/tiers' target='_blank'><img height='56' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi3.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
- </p>
+<a href="https://www.patreon.com/ttsvoicewizard"><img alt="Patreon" src="https://github-production-user-asset-6210df.s3.amazonaws.com/101527472/273461878-6421f8bc-303f-4d66-9515-e96f3ba2119b.png"></a>
+
 
 ## GitHub Wiki Table of Contents
 ### Quick Start Guide
