@@ -60,12 +60,15 @@ Unlock the power of VoiceWizardPro today! 🚀
 #### 6/2/2023 Announcement
 - DeepGram Speech Recognition added to Pro (pre-release)
 
-#### 7/7/2023
+#### 7/7/2023 Announcement
 - Support added for TTS Voices from IBM Watson
 
 #### 9/8/2023 Announcement
 - Support added for for 40 new languages
 - Tiers above Acolyte now have 1000 max characters per request (Acolyte still has 300 per request)
+
+#### 10/6/2023 Announcement
+- Deepgram now using their [nova 2 model](https://deepgram.com/learn/nova-2-speech-to-text-api) (English only)
 
 # How to get API Key
 
