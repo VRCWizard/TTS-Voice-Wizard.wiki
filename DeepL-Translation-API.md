@@ -23,6 +23,10 @@ Ready to elevate your TTS game? Dive into VoiceWizardPro now! For detailed insig
 
 Unlock the power of VoiceWizardPro today! 🚀
 
+<p align="center"> 
+  <a href="https://ko-fi.com/ttsvoicewizard"><img alt="Ko-Fi" src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white"></a>
+  <a href="https://www.patreon.com/ttsvoicewizard"><img alt="Ko-Fi" src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white"></a>
+<p/>
 <a href="https://www.patreon.com/ttsvoicewizard"><img alt="Patreon" src="https://github-production-user-asset-6210df.s3.amazonaws.com/101527472/273461878-6421f8bc-303f-4d66-9515-e96f3ba2119b.png"></a>
 
 <p align="center">
