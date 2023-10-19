@@ -111,7 +111,7 @@ Unlock the power of VoiceWizardPro today! 🚀
 
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/d007ce38-0680-49d8-93f7-a593d4d86756)
 
-- Go to the Speech Provider > Voice Wizard Pro and scroll down to DeepGram Recogntion.
+- Go to the Speech Provider > Voice Wizard Pro and scroll down to DeepGram Recognition.
 
 ![image](https://github.com/VRCWizard/TTS-Voice-Wizard/assets/101527472/dfde059b-3a60-4017-b358-e04d03e8d84a)
 
