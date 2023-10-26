@@ -1,5 +1,5 @@
 # Using Voice Commands
-- Voice Commands can be activated using any of the 3 speech to text options (Azure, System Speech, Web Captioner)
+- Voice Commands can be activated using any of the speech to text options
 - Upon using a voice command an OSC message will be sent to the Device and Port specified in Text Settings
 - When a command is activated a message will display in the log
 ![image](https://user-images.githubusercontent.com/101527472/206941341-7c44d051-9864-4073-887f-62846fad8c2c.png)
