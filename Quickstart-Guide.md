@@ -1,3 +1,6 @@
+# [UPDATED QUICK START GUIDE](https://ttsvoicewizard.com/docs/getting-started/gettingStarted) <----
+
+
 ## 🔑 Unlock VoiceWizardPro Benefits!
 Subscribe to [Ko-Fi](https://ko-fi.com/ttsvoicewizard/tiers) or [Patreon](https://www.patreon.com/ttsvoicewizard) and experience a world of powerful features that will transform your TTS and translation experience:
 
