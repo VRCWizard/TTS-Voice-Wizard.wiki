@@ -1,3 +1,5 @@
+# [UPDATED Whisper Documentation](https://ttsvoicewizard.com/docs/SpeechRecognitionMethods/Whisper) <----
+
 
 Implementation using [WhisperNet](https://github.com/Const-me/Whisper) a C# wrapper for [whisper.cpp](https://github.com/ggerganov/whisper.cpp) <br />
 
