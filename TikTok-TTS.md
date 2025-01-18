@@ -28,3 +28,5 @@ https://api16-normal-c-useast2a.tiktokv.com/media/api/text/speech/invoke
 ![image](https://github.com/user-attachments/assets/13578090-844b-47ed-8d3b-4efb8697cc6b)
 
 6. Copy the value and in TTS Voice Wizard navigate to Speech Provider > Local > TikTok TTS and paste the value in the SessionID text field.
+
+6. If you are still getting an error message than either your sessionID is incorrect/expired or the API URL you selected isn't correct any you will need to try a different one.
