@@ -1,5 +1,5 @@
 # How to get your TikTok API URL and SessionID
-1. Download the latest pre-release of TTS Voice Wizard [TTS Voice Wizard v1.7.4.1](https://github.com/VRCWizard/TTS-Voice-Wizard/releases/tag/v1.7.4.1)
+1. Download the latest pre-release of TTS Voice Wizard [TTS Voice Wizard v1.7.4.1](https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.7.4.1/TTSVoiceWizard-v1.7.4.1-x64.zip)
 
 1. Some of the steps here can only be done with [FireFox](https://www.mozilla.org/en-US/firefox/new/), if you do not already have FireFox please install it before continuing.
 2. Log in to the [TikTok Web App](https://tiktok.com/). You will need to be logged in, if you do not have an account then create one.
