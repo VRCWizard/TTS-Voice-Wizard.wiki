@@ -5,7 +5,7 @@
 
 ### Finding your API URL
 4. Open the extension, on TikTok while logged in, and look for `store-idc`. (The `store-idc` value will only appear on FireFox).
-5. The value for store-idc is the region that you're connected to. You will need this to figure out your TikTok API URL
+5. The value for store-idc is the region that you're connected to. You will need this to figure out your TikTok API URL.
 ![image](https://github.com/user-attachments/assets/7d53201f-8e4e-4faf-b16b-c3357f4a8ed6)
 - Here is a list of common urls
 ```https://api16-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke
