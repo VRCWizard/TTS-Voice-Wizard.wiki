@@ -2,7 +2,7 @@
 1. Some of the steps here can only be done with [FireFox](https://www.mozilla.org/en-US/firefox/new/), if you do not already have FireFox please install it before continuing.
 2. Log in to the [TikTok Web App](https://tiktok.com/). You will need to be logged in, if you do not have an account then create one.
 3. Install the [Cookie Editor](https://cookie-editor.cgagnier.ca/) extension for FireFox.
-4. Open the extension (On TikTok while logged in) and look for `store-idc`. (The `store-idc` value will only appear on FireFox not Google Chrome).
+4. Open the extension, on TikTok while logged in, and look for `store-idc`. (The `store-idc` value will only appear on FireFox).
 5. The value for store-idc is the region that you connected to. You will this to figure out your TikTok API URL
 ![image](https://github.com/user-attachments/assets/7d53201f-8e4e-4faf-b16b-c3357f4a8ed6)
 - Here is a list of common urls
