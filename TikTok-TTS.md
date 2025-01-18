@@ -1,1 +1,28 @@
-test
+
+1. Some of the steps here can only be done with [FireFox](https://www.mozilla.org/en-US/firefox/new/), if you do not already have FireFox please install it before continuing.
+2. Log in to the [TikTok Web App](https://tiktok.com/). You will need to be logged in, if you do not have an account then create one.
+3. Install the [Cookie Editor](https://cookie-editor.cgagnier.ca/) extension for FireFox.
+4. Open the extension (On TikTok while logged in) and look for `store-idc`
+5. The value for store-idc is the region that you connected to. You will this to figure out your TikTok API URL
+![image](https://github.com/user-attachments/assets/7d53201f-8e4e-4faf-b16b-c3357f4a8ed6)
+- Here is a list of common urls
+```https://api16-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke
+https://api16-core-c-useast1a.tiktokv.com/media/api/text/speech/invoke
+https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke
+https://api16-core.tiktokv.com/media/api/text/speech/invoke
+https://api16-core-useast5.us.tiktokv.com/media/api/text/speech/invoke
+https://api19-core-c-useast1a.tiktokv.com/media/api/text/speech/invoke
+https://api-core.tiktokv.com/media/api/text/speech/invoke
+https://api-normal.tiktokv.com/media/api/text/speech/invoke
+https://api19-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke
+https://api16-core-c-alisg.tiktokv.com/media/api/text/speech/invoke
+https://api16-normal-c-alisg.tiktokv.com/media/api/text/speech/invoke
+https://api22-core-c-alisg.tiktokv.com/media/api/text/speech/invoke
+https://api16-normal-c-useast2a.tiktokv.com/media/api/text/speech/invoke
+```
+- Based on my value for `store-idc` which is "useast5" we can deduce that the URL I need to use is `https://api16-core-useast5.us.tiktokv.com/media/api/text/speech/invoke` or `https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke`
+6. We can copy and paste the URL into the API URL text field in TTS Voice Wizard
+![image](https://github.com/user-attachments/assets/0f464160-9653-42e8-8d5d-917ea4a59ef7)
+
+5. Open the extension and look for `sessionid`
+Copy it and paste it.
