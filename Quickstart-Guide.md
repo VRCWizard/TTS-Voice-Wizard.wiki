@@ -68,7 +68,7 @@ The [Tutorial Video](https://youtu.be/Q4kaXcA74Bo) will run you through the esse
 
 
 1. Download the latest version here:  <br />
-<a href="https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.6.0.6/TTSVoiceWizard-v1.6.0.6-x64.zip"><img src="https://custom-icon-badges.demolab.com/badge/-Download-F25278?style=for-the-badge&logo=download&logoColor=white"></a>
+<a href="https://github.com/VRCWizard/TTS-Voice-Wizard/releases/download/v1.7.5/TTSVoiceWizard-v1.7.5-x64.zip"><img src="https://custom-icon-badges.demolab.com/badge/-Download-F25278?style=for-the-badge&logo=download&logoColor=white"></a>
 2. Unzip/extract the files
 3. Run the .exe file 
 
