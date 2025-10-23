@@ -10,19 +10,19 @@
 5. The value for store-idc is the region that you're connected to. You will need this to figure out your TikTok API URL.
 ![image](https://github.com/user-attachments/assets/7d53201f-8e4e-4faf-b16b-c3357f4a8ed6)
 - Here is a list of common urls
-```https://api16-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke
-https://api16-core-c-useast1a.tiktokv.com/media/api/text/speech/invoke
-https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke
-https://api16-core.tiktokv.com/media/api/text/speech/invoke
-https://api16-core-useast5.us.tiktokv.com/media/api/text/speech/invoke
-https://api19-core-c-useast1a.tiktokv.com/media/api/text/speech/invoke
-https://api-core.tiktokv.com/media/api/text/speech/invoke
-https://api-normal.tiktokv.com/media/api/text/speech/invoke
-https://api19-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke
-https://api16-core-c-alisg.tiktokv.com/media/api/text/speech/invoke
-https://api16-normal-c-alisg.tiktokv.com/media/api/text/speech/invoke
-https://api22-core-c-alisg.tiktokv.com/media/api/text/speech/invoke
-https://api16-normal-c-useast2a.tiktokv.com/media/api/text/speech/invoke
+```https://api16-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke/
+https://api16-core-c-useast1a.tiktokv.com/media/api/text/speech/invoke/
+https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke/
+https://api16-core.tiktokv.com/media/api/text/speech/invoke/
+https://api16-core-useast5.us.tiktokv.com/media/api/text/speech/invoke/
+https://api19-core-c-useast1a.tiktokv.com/media/api/text/speech/invoke/
+https://api-core.tiktokv.com/media/api/text/speech/invoke/
+https://api-normal.tiktokv.com/media/api/text/speech/invoke/
+https://api19-normal-c-useast1a.tiktokv.com/media/api/text/speech/invoke/
+https://api16-core-c-alisg.tiktokv.com/media/api/text/speech/invoke/
+https://api16-normal-c-alisg.tiktokv.com/media/api/text/speech/invoke/
+https://api22-core-c-alisg.tiktokv.com/media/api/text/speech/invoke/
+https://api16-normal-c-useast2a.tiktokv.com/media/api/text/speech/invoke/
 ```
 - Based on my value for `store-idc` which is "useast5" we can deduce that from the list above my URL is either `https://api16-core-useast5.us.tiktokv.com/media/api/text/speech/invoke` or `https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke`. After trying both URLs we can see that the one with "core" gives an error and our url is `https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke`.
 6. We can copy the URL from above and in TTS Voice Wizard navigate to **Speech Provider > Local > TikTok TTS** and paste the value in the API URL text field.
