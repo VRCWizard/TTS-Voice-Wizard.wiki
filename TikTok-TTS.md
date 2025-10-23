@@ -24,7 +24,7 @@ https://api16-normal-c-alisg.tiktokv.com/media/api/text/speech/invoke/
 https://api22-core-c-alisg.tiktokv.com/media/api/text/speech/invoke/
 https://api16-normal-c-useast2a.tiktokv.com/media/api/text/speech/invoke/
 ```
-- Based on my value for `store-idc` which is "useast5" we can deduce that from the list above my URL is either `https://api16-core-useast5.us.tiktokv.com/media/api/text/speech/invoke` or `https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke`. After trying both URLs we can see that the one with "core" gives an error and our url is `https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke`.
+- Based on my value for `store-idc` which is "useast5" we can deduce that from the list above my URL is either `https://api16-core-useast5.us.tiktokv.com/media/api/text/speech/invoke/` or `https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke/`. After trying both URLs we can see that the one with "core" gives an error and our url is `https://api16-normal-useast5.us.tiktokv.com/media/api/text/speech/invoke/`.
 6. We can copy the URL from above and in TTS Voice Wizard navigate to **Speech Provider > Local > TikTok TTS** and paste the value in the API URL text field.
 ![image](https://github.com/user-attachments/assets/0f464160-9653-42e8-8d5d-917ea4a59ef7)
 
