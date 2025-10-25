@@ -37,5 +37,9 @@ https://api16-normal-c-useast2a.tiktokv.com/media/api/text/speech/invoke/
 
 ![image](https://github.com/user-attachments/assets/a5fa91c2-d9b0-427f-a065-3fdcdc667ab4)
 
+9. Enable "Use your own Session ID
+<img width="840" height="275" alt="image" src="https://github.com/user-attachments/assets/5015f7e1-a27b-4066-b576-5f7f4d7c10da" />
 
-9. If you are still getting an error message than either your sessionID is incorrect/expired or the selected API URL isn't correct and you will need to try a different one.
+
+
+10. If you are still getting an error message than either your sessionID is incorrect/expired or the selected API URL isn't correct and you will need to try a different one. Post in the Discord help channel for assistance.
